@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generationId": "50d766d4-8bcb-4126-87aa-5b8728eebc94",
-  "generatedAt": "2026-12-19T13:04:18.443Z",
+  "generationId": "36294230-4796-4bc3-91aa-77ef1f192007",
+  "generatedAt": "2026-12-19T17:32:17.865Z",
   "sources": [
     {
       "id": "cns-china",
@@ -11,8 +11,8 @@
       "category": "news",
       "attribution": "中新网 · 国内 · 标题、短摘要，全文请访问原站",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T13:04:18.443Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z"
+      "lastSuccessAt": "2026-12-19T17:32:17.865Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "cns-world",
@@ -22,8 +22,8 @@
       "category": "news",
       "attribution": "中新网 · 国际 · 标题、短摘要，全文请访问原站",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T13:04:18.443Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z"
+      "lastSuccessAt": "2026-12-19T17:32:17.865Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "cns-finance",
@@ -33,8 +33,8 @@
       "category": "news",
       "attribution": "中新网 · 财经 · 标题、短摘要，全文请访问原站",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T13:04:18.443Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z"
+      "lastSuccessAt": "2026-12-19T17:32:17.865Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "cns-society",
@@ -44,8 +44,8 @@
       "category": "news",
       "attribution": "中新网 · 社会 · 标题、短摘要，全文请访问原站",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T13:04:18.443Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z"
+      "lastSuccessAt": "2026-12-19T17:32:17.865Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "npr-world",
@@ -55,8 +55,8 @@
       "category": "news",
       "attribution": "NPR · World · 标题、短摘要，全文请访问原站",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T13:04:18.443Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z"
+      "lastSuccessAt": "2026-12-19T17:32:17.865Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "ithome-tech",
@@ -66,8 +66,8 @@
       "category": "news",
       "attribution": "IT之家 · 科技 · 标题、短摘要，全文请访问原站",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T13:04:18.443Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z"
+      "lastSuccessAt": "2026-12-19T17:32:17.865Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank",
@@ -77,8 +77,8 @@
       "homepage": "https://www.bilibili.com/v/popular/rank/all",
       "attribution": "哔哩哔哩 · 原榜单顺序，热度为原平台播放数",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T13:04:18.443Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z"
+      "lastSuccessAt": "2026-12-19T17:32:17.865Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "weibo-hot",
@@ -88,10 +88,10 @@
       "homepage": "https://s.weibo.com/top/summary",
       "attribution": "微博热搜 · UAPI 免费公开聚合，非微博官方接口",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T13:04:18.443Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z",
-      "upstreamUpdatedAt": "2026-12-19T12:51:42.389Z",
-      "message": "官方接口暂不可用，当前通过 UAPI 免费公开榜单更新；榜单时间 12/19 20:51 北京时间。"
+      "lastSuccessAt": "2026-12-19T17:32:17.865Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z",
+      "upstreamUpdatedAt": "2026-12-19T17:06:54.035Z",
+      "message": "官方接口暂不可用，当前通过 UAPI 免费公开榜单更新；榜单时间 12/20 01:06 北京时间。"
     },
     {
       "id": "tieba-hot",
@@ -101,8 +101,8 @@
       "homepage": "https://tieba.baidu.com/",
       "attribution": "百度贴吧 · 当前热议话题",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T13:04:18.443Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z",
+      "lastSuccessAt": "2026-12-19T17:32:17.865Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z",
       "message": "贴吧原站当前热议话题；原站未提供榜单更新时间，本站单独显示获取时间。"
     },
     {
@@ -113,10 +113,10 @@
       "homepage": "https://www.zhihu.com/hot",
       "attribution": "知乎 · 热榜 · UAPI 免费公开聚合，非平台官方接口",
       "status": "ok",
-      "lastSuccessAt": "2026-12-19T13:04:18.443Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z",
-      "upstreamUpdatedAt": "2026-12-19T12:51:42.389Z",
-      "message": "通过 UAPI 免费公开榜单更新；榜单时间 12/19 20:51 北京时间。"
+      "lastSuccessAt": "2026-12-19T17:32:17.865Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z",
+      "upstreamUpdatedAt": "2026-12-19T17:06:54.035Z",
+      "message": "通过 UAPI 免费公开榜单更新；榜单时间 12/20 01:06 北京时间。"
     },
     {
       "id": "twitter-trends",
@@ -128,7 +128,7 @@
       "attribution": "X / Twitter 公开趋势 · SandBase 第三方服务，非 X 官方接口",
       "status": "cached",
       "lastSuccessAt": "2026-12-19T06:53:09.654Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z",
       "message": "X 趋势服务暂时无法更新（地区：美国）。保留最近成功内容与时间；可前往原站查看。"
     },
     {
@@ -140,7 +140,7 @@
       "attribution": "小红书公开笔记元数据 · 第三方推荐接口；完整内容与互动请访问原站 · SandBase",
       "status": "cached",
       "lastSuccessAt": "2026-12-15T12:58:04.249Z",
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z",
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z",
       "message": "推荐服务暂时无法连接（HTTP 400）"
     },
     {
@@ -151,7 +151,7 @@
       "status": "external",
       "message": "报价在来源组件中查看；默认不采集未经核实展示许可的行情",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z"
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "market-us",
@@ -161,7 +161,7 @@
       "status": "external",
       "message": "报价在来源组件中查看；默认不采集未经核实展示许可的行情",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z"
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "market-commodities",
@@ -171,10 +171,118 @@
       "status": "external",
       "message": "报价在来源组件中查看；默认不采集未经核实展示许可的行情",
       "lastSuccessAt": null,
-      "lastAttemptAt": "2026-12-19T13:04:18.443Z"
+      "lastAttemptAt": "2026-12-19T17:32:17.865Z"
     }
   ],
   "items": [
+    {
+      "id": "cns-china-88db19ed182d71db",
+      "sourceId": "cns-china",
+      "title": "中国建成世界最大规模强流质子超导直线加速器",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751808.shtml",
+      "channel": "国内",
+      "kind": "article",
+      "description": "中新社北京12月19日电 (记者 孙自法)记者19日从中国科学院近代物理研究所获悉，由该所承担建设的国家重大科技基础设施——加速器驱动嬗变研究装置(CiADS)近日迎来里程碑节点，其超导直线加速器顺利实现4K液氦低温下真空全线贯通，标志着世界上最大规模的强流质子超导直线加速器建成。",
+      "publishedAt": "2026-12-19T14:21:02.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-china-5206e06c38f07d8f",
+      "sourceId": "cns-china",
+      "title": "持续筑牢农业农村发展基础",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751804.shtml",
+      "channel": "国内",
+      "kind": "article",
+      "description": "刚刚闭幕的中央农村工作会议，全面贯彻习近平总书记关于“三农”工作的重要论述和重要指示精神，落实中央经济工作会议精神，分析当前“三农”工作面临的形势，对做好明年“三农”工作作出重要部署。",
+      "publishedAt": "2026-12-19T14:12:11.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-china-8514ec89db33bd53",
+      "sourceId": "cns-china",
+      "title": "战略引领，2026年中美元首互动的重要时刻",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751768.shtml",
+      "channel": "国内",
+      "kind": "article",
+      "description": "新华社北京12月17日电(记者乔继红 孙浩)当地时间12月15日晚，迈阿密多拉尔庄园，在此间出席二十国集团领导人峰会的习近平主席应邀出席美国总统特朗普举行的晚宴，双方实现年内4次会晤。",
+      "publishedAt": "2026-12-19T13:34:11.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-china-78ab98453be332a4",
+      "sourceId": "cns-china",
+      "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751800.shtml",
+      "channel": "国内",
+      "kind": "article",
+      "description": "2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。",
+      "publishedAt": "2026-12-19T13:34:01.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-china-3de05028f669f3fb",
+      "sourceId": "cns-china",
+      "title": "【讲习所·中国与世界】直面世界经济增长之困 习近平主席开出中国良方",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751773.shtml",
+      "channel": "国内",
+      "kind": "article",
+      "description": "【本期导读】",
+      "publishedAt": "2026-12-19T13:33:39.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-china-7c1808a24d57cffa",
+      "sourceId": "cns-china",
+      "title": "王毅宣布世界人工智能合作组织正式投入实体化运行",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751798.shtml",
+      "channel": "国内",
+      "kind": "article",
+      "description": "2026年12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，世界人工智能合作组织今天正式投入实体化运行。各成员国要同心聚力、接续耕耘，为了我们共同的事业而不懈努力。中方提出以下几点建议：",
+      "publishedAt": "2026-12-19T13:33:03.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-china-73adfe95e4f1d619",
+      "sourceId": "cns-china",
+      "title": "时政纪录片丨运筹帷幄谋大势 自信从容显担当——习近平主席赴美国出席二十国集团领导人第二十一次峰会纪实",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751767.shtml",
+      "channel": "国内",
+      "kind": "article",
+      "description": "12月13日至16日",
+      "publishedAt": "2026-12-19T13:32:47.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-china-12414d4ee3bfc096",
+      "sourceId": "cns-china",
+      "title": "广西人大网络宣传 “破圈” 立法监督更接地气",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751774.shtml",
+      "channel": "国内",
+      "kind": "article",
+      "description": "中新网南宁12月19日电(陈秋霞 肖晴 韦丽莉)从基层卫生立法到生态环保监督，今年以来，广西人大通过网络话题宣传，把履职现场变为传播现场，让人大立法、监督工作与公众的距离更近。两项活动累计推出报道397篇(条)，全网阅读量超3.3亿次。",
+      "publishedAt": "2026-12-19T13:24:14.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-china-cd36d930d952421f",
+      "sourceId": "cns-china",
+      "title": "学术著作《两岸冠籍同宗同名聚落》在福州发布",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751792.shtml",
+      "channel": "国内",
+      "kind": "article",
+      "description": "中新网福州12月19日电 (叶秋云)《两岸冠籍同宗同名聚落》书籍揭幕发布仪式19日在福建福州举行。作为大陆首部全面系统研究两岸冠籍同宗同名聚落地名历史渊源的学术著作，该书为闽台历史渊源、家族迁徙和地名文化研究提供资料基础。",
+      "publishedAt": "2026-12-19T13:17:20.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
     {
       "id": "cns-china-d1c25ce4669aa9c5",
       "sourceId": "cns-china",
@@ -184,7 +292,7 @@
       "kind": "article",
       "description": "中新网福州12月19日电 (郑江洛)由福州市台湾同胞联谊会主办的“青春聚榕城 同心促融合”在榕高校台生座谈交流活动19日在福州举行，来自福建师范大学、福建医科大学等高校的40名台湾学子与在榕就业创业台青代表等50余人参加。",
       "publishedAt": "2026-12-19T12:31:47.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -196,7 +304,7 @@
       "kind": "article",
       "description": "中新网西安12月19日电 (记者 阿琳娜)由西北大学主办的地球与行星科学前沿及学科发展战略论坛19日在西安举行。来自全国各地的地学领域两院院士、顶尖专家共180余位，围绕地球与行星科学前沿重大科学问题、地球科学发展战略、地学高等教育改革与拔尖创新人才培养等开展深入研讨，共谋中国地球与行星科学高质量发展大计。论坛开幕式上，西北大学地球与行星科学学院正式揭牌成立",
       "publishedAt": "2026-12-19T12:27:19.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -208,7 +316,7 @@
       "kind": "article",
       "description": "2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团(G20)领导人第二十一次峰会，并发表重要讲话。",
       "publishedAt": "2026-12-19T12:22:57.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -220,7 +328,7 @@
       "kind": "article",
       "description": "中新社上海12月19日电 12月19日，中共中央政治局委员、外交部长王毅在上海会见来华出席世界人工智能合作组织理事会全体会议的肯尼亚内阁首席部长兼外长穆达瓦迪。",
       "publishedAt": "2026-12-19T12:21:26.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -232,7 +340,7 @@
       "kind": "article",
       "description": "中新社上海12月19日电 12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议并致辞。",
       "publishedAt": "2026-12-19T12:20:58.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -244,7 +352,7 @@
       "kind": "article",
       "description": "中新网广州12月19日电 (记者 王坚)第八届国际科技创新学术交流大会(IAECST2026)19日在广州举行。会上，《中国国际学术会议发展蓝皮书2026》(简称《蓝皮书2026》)正式发布。",
       "publishedAt": "2026-12-19T11:49:54.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -256,7 +364,7 @@
       "kind": "article",
       "description": "中新网昆山12月19日电 (记者 钟升)“昆山对于台商来说，是一片发展的沃土。台商在昆山发展得好，产业链、服务、政策、生活配套等昆山都做得很完善，台商来了能赚钱、能扎根、能安心。”在18日晚召开的昆山市台湾同胞投资企业协会第十六届第三次会员大会上，昆山市台协会辅导会长宗绪惠说道。",
       "publishedAt": "2026-12-19T11:48:54.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -268,7 +376,7 @@
       "kind": "article",
       "description": "中新社厦门12月19日电 (吴冠标)第十三届海峡两岸老少书画交流活动19日在福建厦门举行，两岸百余名老少书画家、书画爱好者参加。",
       "publishedAt": "2026-12-19T11:42:12.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -280,7 +388,7 @@
       "kind": "article",
       "description": "中新网北京12月19日电 (金志成)由台盟中央主办、台海出版社承办的“第十三届大江论坛·2026两岸文化出版对话交流活动”19日在北京开幕。两岸文化出版界百余位机构代表和业内人士参加，全国政协常委、台盟中央副主席孔令智致辞。",
       "publishedAt": "2026-12-19T11:41:32.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -292,7 +400,7 @@
       "kind": "article",
       "description": "中新社湖南怀化12月19日电 (付敬懿)“在这里看到了外曾祖父和队友成功执行行动的影像资料，中美飞行员并肩奋战后彼此更亲近了。”美国南加州大学学生、飞虎队后裔莉莉·杨19日在湖南怀化芷江县表示，中美青少年面对面互动是建立联结和友谊的方式，大家共同学习、研究就能解决问题。",
       "publishedAt": "2026-12-19T11:07:44.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -304,7 +412,7 @@
       "kind": "article",
       "description": "军情时间到丨2026年人民军队年终盘点 海陆空高光时刻全回顾",
       "publishedAt": "2026-12-19T11:04:04.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -316,7 +424,7 @@
       "kind": "article",
       "description": "新华社美国迈阿密12月18日电#8195;心相近｜跨越大洋，感受中美青春之约的暖流",
       "publishedAt": "2026-12-19T10:46:32.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -328,7 +436,7 @@
       "kind": "article",
       "description": "12月13日至16日，国家主席习近平应邀赴美国出席二十国集团(G20)领导人第二十一次峰会。在迈阿密3天时间里，习近平主席密集出席一系列重要多双边活动，在峰会上围绕“增长和去监管”“能源富足”“创新”议题发表重要讲话，受到国际舆论高度关注。多国媒体报道认为，在世界经济承压、国际分歧加剧、全球治理变革背景下，中国坚定维护自由贸易，积极推动国际合作，携手各方应对",
       "publishedAt": "2026-12-19T10:46:16.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -340,7 +448,7 @@
       "kind": "article",
       "description": "新华社北京12月18日电#8195;题：2027年“三农”工作怎么干 中央农村工作会议划出重点",
       "publishedAt": "2026-12-19T10:46:02.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -352,7 +460,7 @@
       "kind": "article",
       "description": "中新网南宁12月19日电(韦佳秀)广西壮族自治区财政厅近日发布消息称，2026年以来，该厅围绕知识产权全链条加大财政投入，夯实知识产权强区建设财力保障。",
       "publishedAt": "2026-12-19T10:16:57.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -364,7 +472,7 @@
       "kind": "article",
       "description": "中新网福州12月19日电 (记者 闫旭)“纪念福建船政创办160周年：全球视野下的船政文化与海洋文明”国际学术会议19日在福州开幕。来自中国、英国、韩国等国家和地区的船政后裔代表、专家学者和青年学生90余人参加会议，围绕船政文化、海军史、海防史与海洋文明等议题展开研讨。",
       "publishedAt": "2026-12-19T09:46:27.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -376,7 +484,7 @@
       "kind": "article",
       "description": "中新网山东邹城12月19日电 (吕妍 冯伟)鲁英“石榴籽·阳光巴郎”青少年文化体育交流及人才培育项目结营仪式12月19日在济宁邹城市举行。近40名来自新疆维吾尔自治区喀什地区英吉沙县的青少年相聚孟子故里，以足球为纽带、以文化为桥梁，在同场竞技与研学体验中增进了解、厚植情谊，在交流交融中铸牢中华民族共同体意识。",
       "publishedAt": "2026-12-19T09:44:45.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -388,7 +496,7 @@
       "kind": "article",
       "description": "中新网乌鲁木齐12月19日电 (史玉江)新疆生产建设兵团(下称“兵团”)新闻办18日召开“繁荣发展文化事业奋力建设文化强兵团”新闻发布会。兵团文化体育广电和旅游局党组成员、副局长张俊苹表示，兵团已建成14个文化馆、19个博物馆、9个图书馆、5个美术馆、189个团场综合文化活动中心，团场、连队(社区)综合文化阵地实现全覆盖。",
       "publishedAt": "2026-12-19T09:42:14.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -400,115 +508,19 @@
       "kind": "article",
       "description": "新华社快讯：12月19日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕2027年合作组织重点工作进行深入交流，形成广泛共识，标志着世界人工智能合作组织进入实体化运行的新阶段。",
       "publishedAt": "2026-12-19T09:12:01.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "cns-china-03a411ed5f04572c",
-      "sourceId": "cns-china",
-      "title": "首艘、首次、首台！本周多领域硬核成果上新",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751630.shtml",
-      "channel": "国内",
+      "id": "cns-world-97c1a6a2d1875be1",
+      "sourceId": "cns-world",
+      "title": "7名军人在俄军方医院火灾中死亡",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
+      "channel": "国际",
       "kind": "article",
-      "description": "本周",
-      "publishedAt": "2026-12-19T09:03:48.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-china-3e7219ba14d27271",
-      "sourceId": "cns-china",
-      "title": "东西问丨吴志良：为何唯有中华文明五千多年不断流？",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751618.shtml",
-      "channel": "国内",
-      "kind": "article",
-      "description": "作者 吴志良 澳门基金会行政委员会主席",
-      "publishedAt": "2026-12-19T08:49:11.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-china-718ab675ae5e7c1a",
-      "sourceId": "cns-china",
-      "title": "中核三门核电3号机组开始首次装料",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751620.shtml",
-      "channel": "国内",
-      "kind": "article",
-      "description": "记者从中核集团了解到，12月18日15时10分，中核集团旗下中国核电投资控股的三门核电3号机组首次核燃料装载工作正式开始，三门核电二期工程向建成投产发电的目标迈出关键一步。",
-      "publishedAt": "2026-12-19T08:35:26.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-china-f38ffb28c1838a33",
-      "sourceId": "cns-china",
-      "title": "第三代“雪豹”6×6轮式载具在南极投入应用验证",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751619.shtml",
-      "channel": "国内",
-      "kind": "article",
-      "description": "日前，我国自主研制的第三代“雪豹”6×6轮式载具首次在南极大陆投入应用验证。总台记者随车进行了试运行。",
-      "publishedAt": "2026-12-19T08:32:54.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-china-4a40aba4a1398939",
-      "sourceId": "cns-china",
-      "title": "福建师范大学发布大千新文科大模型",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751605.shtml",
-      "channel": "国内",
-      "kind": "article",
-      "description": "中新网福州12月19日电 (叶秋云吕明)19日，“大千新文科大模型发布会暨面向中国哲学社会科学自主知识体系的新文科建设圆桌论坛”在福建师范大学旗山校区举行。",
-      "publishedAt": "2026-12-19T08:13:25.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-china-3b7959aa20a2e5f7",
-      "sourceId": "cns-china",
-      "title": "亮相APEC会议周的岭南非遗展面向公众开放",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751596.shtml",
-      "channel": "国内",
-      "kind": "article",
-      "description": "中新网深圳12月19日电 (记者 索有为)“潮涌湾区 物茂风华——岭南非遗的传承与创新”展览在2026年亚太经合组织(APEC)领导人会议周期间备受瞩目，这场饱含岭南意趣的非遗盛宴12月19日在深圳设计博物馆面向公众开放。",
-      "publishedAt": "2026-12-19T07:46:29.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-china-78e6f0f003ba4ade",
-      "sourceId": "cns-china",
-      "title": "一习话丨“始终绷紧粮食安全这根弦”",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751574.shtml",
-      "channel": "国内",
-      "kind": "article",
-      "description": "粮食安全始终是习近平总书记心系的“国之大者”。今年6月底，总书记专程到粮食大省山东考察夏粮收获和夏种情况，在田间地头与种粮大户、农机手等面对面交流，强调“保障粮食等重要农产品稳定供给是农业生产的重中之重”，勉励乡亲们“争取今年又是一个丰收年”。",
-      "publishedAt": "2026-12-19T07:42:05.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-china-2405dc8e9f8d9967",
-      "sourceId": "cns-china",
-      "title": "习近平总书记关切事｜沃野千里产业兴",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751572.shtml",
-      "channel": "国内",
-      "kind": "article",
-      "description": "强国必先强农，农强方能国强。建设农业强国，当前要抓好乡村振兴。",
-      "publishedAt": "2026-12-19T07:41:45.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-china-009903dd443c49c6",
-      "sourceId": "cns-china",
-      "title": "独家视频丨习近平同G20与会多国领导人友好交流",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751568.shtml",
-      "channel": "国内",
-      "kind": "article",
-      "description": "12月13日至16日，国家主席习近平赴美国迈阿密出席二十国集团(G20)领导人第二十一次峰会。",
-      "publishedAt": "2026-12-19T07:41:25.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "description": "俄罗斯南部军区19日通报称，伏尔加格勒一处军方医院当天发生火灾，造成7名军人死亡。",
+      "publishedAt": "2026-12-19T14:35:13.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -520,7 +532,7 @@
       "kind": "article",
       "description": "东观军情 | 一边喊缺钱 一边扩舰队：日本打的什么算盘？",
       "publishedAt": "2026-12-19T12:59:15.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -532,7 +544,7 @@
       "kind": "article",
       "description": "当地时间12月18日下午，日本政府通过内阁决议确定新版“安保三文件”，日本民众自发在首相官邸前举行多场集会。",
       "publishedAt": "2026-12-19T12:56:49.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -544,7 +556,7 @@
       "kind": "article",
       "description": "历史上，日本军国主义曾给中国、亚洲乃至世界带来深重灾难，80多年过去了，日本执政当局仍在竭力否认和美化侵略历史，妄图为军国主义招魂，妄图摆脱所谓“战后束缚”。",
       "publishedAt": "2026-12-19T12:55:19.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -556,7 +568,7 @@
       "kind": "article",
       "description": "据日本方面18日消息，日本首相高市早苗计划将负责首相及政策宣传的内阁广报室的2027财年预算提高至61亿日元(约合人民币2.53亿元)，这一数字将近2026财年预算的9倍。此举引发日本舆论的质疑与批评。",
       "publishedAt": "2026-12-19T12:52:18.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -568,7 +580,7 @@
       "kind": "article",
       "description": "中新网北京12月19日电 (记者 柳棽 孟湘君)12月19日，由教育部大数据与国家传播战略实验室主办，华中科技大学新闻与信息传播学院、华中科技大学国家传播战略研究院、中央民族大学新闻与传播学院协办的第十二届国家传播战略高峰论坛于北京召开。",
       "publishedAt": "2026-12-19T12:51:42.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -580,7 +592,7 @@
       "kind": "article",
       "description": "全球媒体聚焦丨西班牙媒体从海外“中国热”看中国软实力提升",
       "publishedAt": "2026-12-19T12:36:07.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -592,7 +604,7 @@
       "kind": "article",
       "description": "中新网莫斯科12月19日电 (记者 田冰)第三届中俄中小企业投资发展论坛当地时间18日在莫斯科举行。中俄与会嘉宾围绕如何抓住战略机遇、找准合作赛道、突破发展瓶颈、实现互利共赢展开深入交流。",
       "publishedAt": "2026-12-19T11:47:10.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -604,7 +616,7 @@
       "kind": "article",
       "description": "中新网12月19日电 二十国集团领导人第二十一次峰会期间以及结束后，多位与会领导人纷纷在社交账号发布与习近平主席的互动细节。美国总统特朗普、欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩、法国总统马克龙、巴西总统卢拉、墨西哥总统辛鲍姆、韩国总统李在明、印度总理莫迪、土耳其总统埃尔多安、肯尼亚总统鲁托、荷兰首相耶滕等纷纷发帖介绍相关情况。有海外网友评论称：“看到",
       "publishedAt": "2026-12-19T11:10:28.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -616,7 +628,7 @@
       "kind": "article",
       "description": "近日，据《华盛顿邮报》报道，日本防卫省正计划将广岛县吴市一处占地约140公顷的钢铁厂旧址，打造成一座大型综合性军事基地。日本防卫省官员透露，这一基地的建设规模在防卫省历史上“前所未有”。",
       "publishedAt": "2026-12-19T10:48:23.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -628,7 +640,7 @@
       "kind": "article",
       "description": "【环球时报驻日本特约记者 初欣 环球时报特约记者 张芮淇 文远】12月18日，是日本加入联合国70周年的纪念日。这本应是一个反省历史教训、重申和平承诺的日子，但在这一天，东京又猛踩了一脚“历史倒车”的油门。当天，日本政府正式修订“安保三文件”。这是日本国家安全和防卫政策的顶层设计，决定未来十年的战略方向。此次修订涉及诸多内容，包括将防卫费增幅提到战后最高，强",
       "publishedAt": "2026-12-19T10:30:01.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -640,7 +652,7 @@
       "kind": "article",
       "description": "日本政府18日召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动所谓“防卫力变革”，增强持续作战能力。",
       "publishedAt": "2026-12-19T10:25:51.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -652,7 +664,7 @@
       "kind": "article",
       "description": "当地时间18日，日本政府通过新版“安保三文件”，涵盖大幅增加防卫开支，研究引进核动力潜艇，发展AI、无人机等新型作战能力，持续推进扩军备武。",
       "publishedAt": "2026-12-19T10:23:05.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -664,7 +676,7 @@
       "kind": "article",
       "description": "日本政府12月18日召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。与此前版本相比，新版“安保三文件”实现了哪些实质性突破？将给亚太地区安全格局带来什么样的破坏和影响？此次修改，暴露了哪些危险因素，值得国际社会警惕与防范？",
       "publishedAt": "2026-12-19T06:19:20.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -676,7 +688,7 @@
       "kind": "article",
       "description": "闪评｜日本通过新版“安保三文件” 扩军野心绑架地区和平",
       "publishedAt": "2026-12-19T04:18:12.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -688,7 +700,7 @@
       "kind": "article",
       "description": "中新社圣保罗12月18日电 (记者 林春茵)继本月首次在中国债券市场发行45亿元人民币主权熊猫债后，巴西拟于2027年继续在华发行债券。",
       "publishedAt": "2026-12-19T04:10:10.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -700,7 +712,7 @@
       "kind": "article",
       "description": "日本前首相鸠山由纪夫日前在马来西亚接受新华社记者专访时表示，军费扩张暴露日本外交不自信。",
       "publishedAt": "2026-12-19T03:10:10.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -712,7 +724,7 @@
       "kind": "article",
       "description": "中新社北京12月19日电 综合消息：据《以色列时报》当地时间18日报道，以总理艾森科特领导的政府计划给巴勒斯坦伊斯兰抵抗运动(哈马斯)四个月时间解除武装。",
       "publishedAt": "2026-12-19T02:59:47.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -724,7 +736,7 @@
       "kind": "article",
       "description": "中新社圣保罗12月18日电 (记者 林春茵)当地时间12月18日，巴西圣保罗市市长里卡多·努内斯(Ricardo Nunes)签署法案，将中国农历三月廿三妈祖诞辰日定为“圣母妈祖纪念日”，纳入圣保罗市官方活动日历。",
       "publishedAt": "2026-12-19T02:58:43.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -736,7 +748,7 @@
       "kind": "article",
       "description": "国际在线报道(记者 石丽敏)：“这是我在北京学到的最重要的一课：单靠文字不足以认识一个国家，你必须亲自去体验它。”12月18日，摩洛哥网红博主苏子安在结束为期四天的北京之行时，用这句话总结了自己的参访感受。12月15日至18日，他随“全球南方Z世代看北京”网络国际传播活动走访了北京的历史文化地标、科创企业、国潮街区等，并用镜头记录下所见所感。",
       "publishedAt": "2026-12-19T02:55:53.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -748,7 +760,7 @@
       "kind": "article",
       "description": "新华社东京12月18日电(记者梁晨#8195;陈泽安)日本政府18日正式通过旨在进一步扩军备武的新版“安保三文件”。其中新版《国家安全保障战略》提出，日本拟在2027财年内决定是否引进核动力潜艇。这一动向在日本民间引发质疑。",
       "publishedAt": "2026-12-19T02:45:46.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -760,7 +772,7 @@
       "kind": "article",
       "description": "总台记者观察丨日本扩武狂飙背后不散的“兴亚”幽魂",
       "publishedAt": "2026-12-19T02:36:06.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -772,7 +784,7 @@
       "kind": "article",
       "description": "中新网阿斯塔纳12月19日电 (记者 单璐)尽管铁路沿线已安装约9200公里防护栏，牛羊闯入铁轨的情况在哈萨克斯坦仍时有发生。今年前11个月，该国平均每天发生两起以上列车撞击动物事件。",
       "publishedAt": "2026-12-19T01:48:49.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -784,7 +796,7 @@
       "kind": "article",
       "description": "中新网12月19日电 综合报道，日本政府18日召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动所谓“防卫力变革”，谋求增强持续作战能力，并称将研究是否引进核动力潜艇。这一动向引发日本国内担忧和国际社会高度警惕。",
       "publishedAt": "2026-12-19T01:37:14.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -796,7 +808,7 @@
       "kind": "article",
       "description": "中新网12月19日电 据朝中社报道，朝鲜劳动党第九届中央委员会第三次扩大全会于12月18日在平壤召开。朝鲜劳动党总书记、国务委员长金正恩主持全会。",
       "publishedAt": "2026-12-19T00:46:39.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -808,7 +820,7 @@
       "kind": "article",
       "description": "中新社马尼拉12月19日电 (记者 周璟)菲律宾前副总统莎拉·杜特尔特18日表示，已接受参议院弹劾法庭的裁决，目前尚未考虑2028年总统选举，杜特尔特家族也尚未讨论届时的参选人选。",
       "publishedAt": "2026-12-18T23:28:22.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -820,7 +832,7 @@
       "kind": "article",
       "description": "中新社华盛顿12月18日电 (记者 沙晗汀)美国国会参议院当地时间18日通过一项总计约1.4万亿美元农业法案。该法案此前已在众议院获得通过。",
       "publishedAt": "2026-12-18T23:27:56.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -832,19 +844,91 @@
       "kind": "article",
       "description": "中新社布鲁塞尔12月18日电 (记者 德永健)欧盟18日宣布向世界卫生组织追加340万欧元援助，应对正在非洲刚果(金)等国肆虐的埃博拉疫情。",
       "publishedAt": "2026-12-18T23:27:12.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "cns-world-bfe3f9aebf00afe8",
-      "sourceId": "cns-world",
-      "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
-      "channel": "国际",
+      "id": "cns-finance-03dcff45ff54c3c4",
+      "sourceId": "cns-finance",
+      "title": "解读中央经济工作会议：进出口增长如何延续？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml",
+      "channel": "财经",
       "kind": "article",
-      "description": "中新社莫斯科12月18日电 俄罗斯外交部发言人扎哈罗娃18日在例行记者会上表示，俄方将对日本新版“安保三文件”进行仔细研究并作出全面评估，并在构建俄国防与安全体系时将其纳入考量。",
-      "publishedAt": "2026-12-18T23:04:51.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "description": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+      "publishedAt": "2026-12-19T14:33:47.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-finance-7b6c4b1cd95f4379",
+      "sourceId": "cns-finance",
+      "title": "中外专家共议具身智能落地“最后一公里”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml",
+      "channel": "财经",
+      "kind": "article",
+      "description": "中新社北京12月19日电 (记者 陈杭)“2026北京人形全球生态伙伴大会暨品牌焕新发布”19日在北京举行，中外专家与产业人士围绕具身智能从实验室、赛场走向真实场景的“最后一公里”展开对话。与会专家判断，具身智能模型泛化能力有望在2027年大幅提升，真实场景中的可靠性是落地关键。",
+      "publishedAt": "2026-12-19T14:21:06.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-finance-71a3805fcf70c76a",
+      "sourceId": "cns-finance",
+      "title": "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml",
+      "channel": "财经",
+      "kind": "article",
+      "description": "习近平总书记在国家科学技术奖励大会、两院院士大会、中国科协十一大上强调，一体部署重大工程和重大项目，统筹推进原始创新和关键核心技术攻关。",
+      "publishedAt": "2026-12-19T14:12:29.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-finance-a6ebd3e0eea681f4",
+      "sourceId": "cns-finance",
+      "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml",
+      "channel": "财经",
+      "kind": "article",
+      "description": "央视网消息：12月18日，国家邮政局举行新闻发布会，发布前11个月邮政行业主要指标数据。今年以来，我国邮政行业继续保持稳定增长。",
+      "publishedAt": "2026-12-19T13:47:38.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-finance-665efeb973fc2793",
+      "sourceId": "cns-finance",
+      "title": "专家：破解耕地资源“紧平衡”格局，需科技支撑和协同创新",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751777.shtml",
+      "channel": "财经",
+      "kind": "article",
+      "description": "中新网北京12月19日电 (钟余)耕地是粮食生产的根基。中华全国供销合作总社农业生产资料与棉麻局副局长、中国农业生产资料流通协会秘书长程晓霖日前在会上表示，近年来，我国耕地质量保护取得明显成效，但也要清醒看到，耕地资源“紧平衡”格局没有根本改变。要破局，需要科技支撑和协同创新。",
+      "publishedAt": "2026-12-19T13:28:11.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-finance-b79c69d3edfabbda",
+      "sourceId": "cns-finance",
+      "title": "广西柳州打工业旅游“特色牌”赋能文旅融合发展",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751780.shtml",
+      "channel": "财经",
+      "kind": "article",
+      "description": "中新网柳州12月19日电(林馨)12月18日至19日，广西柳州市第九届文化旅游产业发展大会举行。本届大会以“工业智造让旅游体验更美好”为主题，开展文化旅游项目观摩、集中会议及文化旅游招商推介会等系列活动，展示柳州“工业+文旅”融合发展的新成果、新场景、新玩法，打造“潮玩柳州”城市品牌。",
+      "publishedAt": "2026-12-19T13:23:28.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-finance-5c40005b638e86d4",
+      "sourceId": "cns-finance",
+      "title": "一纸法案焊死了美国汽车产业创新的门",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751782.shtml",
+      "channel": "财经",
+      "kind": "article",
+      "description": "给中国汽车加了高额关税，也缓解不了美国的焦虑。",
+      "publishedAt": "2026-12-19T13:01:07.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -856,7 +940,7 @@
       "kind": "article",
       "description": "中新网宜宾12月19日电 (张新)以“酒都宜宾·和美世界”为主题的2026中国国际名酒博览会19日在宜宾开幕。本届博览会开幕式集中释放一批行业新成果，传递出中国白酒面向C端(消费者)、推动高质量发展的鲜明信号。",
       "publishedAt": "2026-12-19T12:34:43.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -868,7 +952,7 @@
       "kind": "article",
       "description": "中新网北京12月19日电 (记者 陈杭)为期三天2026十堰水源地绿色农产品博览会在北京王府井大街举办。本次活动以“一泓清水送北京 农品好物出十堰”为主题，突出成果展示、产品展销、品牌推介、项目合作和产销对接，旨在充分展示京堰对口协作成果，加快建成首都绿色有机食品供应地。",
       "publishedAt": "2026-12-19T12:34:07.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -880,7 +964,7 @@
       "kind": "article",
       "description": "中新网杭州12月19日电(鲍梦妮)12月19日，全国首个产业科协——人工智能产业科协在杭州成立。",
       "publishedAt": "2026-12-19T12:30:09.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -892,7 +976,7 @@
       "kind": "article",
       "description": "中新网沈阳12月19日电 (记者 韩宏)第二届辽宁“九九消费季”活动19日在沈阳启动。",
       "publishedAt": "2026-12-19T12:25:49.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -904,7 +988,7 @@
       "kind": "article",
       "description": "中新网广州12月19日电 (记者 程景伟)近年来，外界谈及广东制造，常常聚焦新能源、人工智能、机器人等风头正劲的新兴赛道。但读懂广东产业全貌，不能忽略传统制造业的分量。",
       "publishedAt": "2026-12-19T11:40:08.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -916,7 +1000,7 @@
       "kind": "article",
       "description": "2025年12月18日，一艘装载着17.9万吨石化原辅料的船舶泊入国投洋浦油储码头30万吨级原油泊位(无人机照片)。自2025年12月18日起，海南自由贸易港正式启动全岛封关。新华社记者 郭程 摄 2026年12月18日",
       "publishedAt": "2026-12-19T11:37:30.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -928,7 +1012,7 @@
       "kind": "article",
       "description": "中新网南昌12月19日电 (记者 吴鹏泉)南昌“打造六城 向新而行”系列主题新闻发布会“幸福之城”专场19日举行。记者从会上了解到，江西南昌将做优做均公共服务、织密织牢保障体系、扎实推进乡村振兴、筑牢守牢安全底线、用心用情办好实事，着力打造“幸福之城”。",
       "publishedAt": "2026-12-19T11:23:47.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -940,7 +1024,7 @@
       "kind": "article",
       "description": "中新网长沙12月19日电 (唐小晴 欧亚琦 吴俊贤 周汝洁)近日，以“湘约大湾区·链动新未来”为主题的长沙县、长沙经开区2026年大湾区(深圳)招商推介大会在深圳举行。",
       "publishedAt": "2026-12-19T11:14:20.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -952,7 +1036,7 @@
       "kind": "article",
       "description": "经”彩新图景｜产业向新、动能向优：发展新质生产力成为投资重点",
       "publishedAt": "2026-12-19T11:09:22.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -964,7 +1048,7 @@
       "kind": "article",
       "description": "晶采观察丨26万亿资金流向“六张网” 培育经济增长新动能",
       "publishedAt": "2026-12-19T11:03:36.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -976,7 +1060,7 @@
       "kind": "article",
       "description": "央视网消息(新闻联播)：11月份，我国工业生产智能化、绿色化转型步伐加快，高端制造支撑明显，工业经济持续向新向优发展。",
       "publishedAt": "2026-12-19T10:56:57.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -988,7 +1072,7 @@
       "kind": "article",
       "description": "全球媒体聚焦 | 外媒：海南自贸港持续释放高水平开放红利",
       "publishedAt": "2026-12-19T10:19:05.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1000,7 +1084,7 @@
       "kind": "article",
       "description": "中新网重庆12月19日电 (杨梦逸)12月19日，2026—2027世界机器人大赛重庆市选拔赛暨脑科学系列活动在重庆市大渡口区开幕。",
       "publishedAt": "2026-12-19T10:08:44.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1012,7 +1096,7 @@
       "kind": "article",
       "description": "中新网海口12月19日电 (记者 张茜翼)海南自贸港的入境客源半径，正随着免签“扩容”向外延伸。自12月18日起，新增20国公民免签入境海南等出入境便利措施落地，海南正借机以“免签+中转”拓展欧美非等远端客源市场。",
       "publishedAt": "2026-12-19T09:50:27.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1024,7 +1108,7 @@
       "kind": "article",
       "description": "中新网北京12月19日电 (记者 刘亮)赛迪顾问日前在北京举办“2027年IT趋势”发布会。会上披露的报告数据显示，2027年中国智能体市场规模预计将达到337.4亿元，同比增长85.3%，到2030年有望突破1200亿元，年均复合增速达71.5%。",
       "publishedAt": "2026-12-19T09:47:41.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1036,7 +1120,7 @@
       "kind": "article",
       "description": "中新网广安12月19日电 (王利文)“我们做的，就是把行政区划的‘断点’变成融合发展的‘接点’。”川渝高竹新区(以下简称“新区”)管委会常务副主任张学秋这样概括新区的探索。这座位于四川邻水县与重庆北碚区交界处的新区，正努力打造跨省域深度融合发展示范样板。",
       "publishedAt": "2026-12-19T09:47:31.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1048,7 +1132,7 @@
       "kind": "article",
       "description": "中新网海口12月19日电 (记者 王晓斌)12月19日，海南省新闻办公室举行发布会介绍支持高标准建设海南自贸港6项出入境政策措施。海南省公安厅明确，经广州白云机场中转入出境的免签旅客在广州可再停留24小时；外籍患者来琼就医体检，停留期限最长180天，2名外籍陪护可随同办理。",
       "publishedAt": "2026-12-19T09:45:17.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1060,7 +1144,7 @@
       "kind": "article",
       "description": "中新网昆明12月19日电 (贝文 )古树多少岁，AI来“断龄”。近日，西南林业大学集中展示“EyeWood木材标本与构造数据库+FRAI木材识别工具+中国古茶树大数据可视化平台”数字化体系，让树龄测算、树种识别等过去深度依赖专家经验判断的林业研究工作，有了强大的数据支撑，助力云南古树名木保护。",
       "publishedAt": "2026-12-19T09:44:17.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1072,7 +1156,7 @@
       "kind": "article",
       "description": "中新社北京12月19日电 (记者 王梦瑶)中国国家能源局19日发布的数据显示，11月份，中国全社会用电量达到8720亿千瓦时，同比增长4.3%，较9月和10月明显回升，分别提高3.1个和2.8个百分点，为下半年来最高增速。",
       "publishedAt": "2026-12-19T09:41:40.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1084,7 +1168,7 @@
       "kind": "article",
       "description": "中新网长沙12月19日电(向一鹏 郑玉茹)两台大直径泥水平衡盾构机19日在湖南长沙下线，将应用于广州铁路枢纽广州东站至新塘站五六线工程(以下简称“广新五六线工程”)隧道群建设。",
       "publishedAt": "2026-12-19T09:31:54.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1096,91 +1180,127 @@
       "kind": "article",
       "description": "新疆、重庆、浙江等地因地制宜发展假日经济——",
       "publishedAt": "2026-12-19T09:11:22.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "cns-finance-b7c5da50e982fd99",
-      "sourceId": "cns-finance",
-      "title": "述评：和机器狗赛跑的孩子，跑出了什么？",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751626.shtml",
-      "channel": "财经",
+      "id": "cns-society-606f0a25c7d13534",
+      "sourceId": "cns-society",
+      "title": "今天，我们为什么需要社区景点？",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751821.shtml",
+      "channel": "趣事",
       "kind": "article",
-      "description": "中新网杭州12月19日电(林波)“加油！加油！”在浙江省温州市第五幼儿园的操场上，一只机器狗迈开四条腿跑起来，身后追着一串小班的孩子。喊声来自操场边几个没轮上的孩子，他们攥着小拳头，喊得比跑的还急。",
-      "publishedAt": "2026-12-19T08:55:39.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "description": "今天，我们为什么需要社区景点？|文旅观察",
+      "publishedAt": "2026-12-19T14:54:22.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "cns-finance-bf2e8f3961edb226",
-      "sourceId": "cns-finance",
-      "title": "海南放大政策叠加效应 畅通外籍旅客出入境通道",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751621.shtml",
-      "channel": "财经",
+      "id": "cns-society-26052f5a00387a38",
+      "sourceId": "cns-society",
+      "title": "2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751820.shtml",
+      "channel": "趣事",
       "kind": "article",
-      "description": "中新网海口12月19日电 (记者 王子谦)中国国家移民管理局近日推出6项出入境政策措施，服务高标准建设海南自贸港。海南省交通运输厅副厅长黄澎19日在落实此项政策的新闻发布会上表示，海南将充分发挥开放航权、免签等政策叠加优势，优化境外客运交通资源供给，抓实配套交通服务保障，推动出入境政策红利落地见效。",
-      "publishedAt": "2026-12-19T08:54:39.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "description": "12月16日至18日，2026年全国网络执法规范化“大比武”活动暨网络执法技能竞赛决赛在四川成都举行。",
+      "publishedAt": "2026-12-19T14:48:04.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "cns-finance-0b426ba540519e06",
-      "sourceId": "cns-finance",
-      "title": "2026年11月份全社会用电量同比增长4.3%",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751615.shtml",
-      "channel": "财经",
+      "id": "cns-society-0f6750ac318c3ae3",
+      "sourceId": "cns-society",
+      "title": "借力冰雪盛会 走好赛旅融合绿色发展之路",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751819.shtml",
+      "channel": "趣事",
       "kind": "article",
-      "description": "11月份，全社会用电量达到8720亿千瓦时，同比增长4.3%，较9、10月份明显回升，分别提高3.1和2.8个百分点，为下半年来最高增速。",
-      "publishedAt": "2026-12-19T08:30:28.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "description": "冰雪微笑曲线 | 借力冰雪盛会 走好赛旅融合绿色发展之路",
+      "publishedAt": "2026-12-19T14:47:26.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "cns-finance-e03b072439937a2c",
-      "sourceId": "cns-finance",
-      "title": "1至11月份中欧班列累计开行超2万列",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751606.shtml",
-      "channel": "财经",
+      "id": "cns-society-0c9f6c96d4c51c1b",
+      "sourceId": "cns-society",
+      "title": "风雪山路间，救灾物资接力向前",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751803.shtml",
+      "channel": "趣事",
       "kind": "article",
-      "description": "【欧洲专线】1至11月份中欧班列累计开行超2万列",
-      "publishedAt": "2026-12-19T08:14:31.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "description": "新华社兰州12月18日电(记者文静、郎兵兵、刘克英)“慢一点，再往左边挪挪！”一辆大货车刚停稳，吊车缓缓伸出长臂，一套活动板房随即腾空而起。几名工作人员赶忙上前，扶稳、调整、固定，再将板房装上等候的小货车。",
+      "publishedAt": "2026-12-19T13:49:56.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "cns-finance-a3019143d392370b",
-      "sourceId": "cns-finance",
-      "title": "海南织密国际医疗配套服务网 为外国人来琼就医体检提供便利",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751601.shtml",
-      "channel": "财经",
+      "id": "cns-society-3bf6876d1616420f",
+      "sourceId": "cns-society",
+      "title": "北京东城将探索“物业+养老” 把助餐助浴等服务嵌入街巷邻里",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751749.shtml",
+      "channel": "趣事",
       "kind": "article",
-      "description": "中新网海口12月19日电 (记者 张茜翼)当前，越来越多的外籍人士正将海南作为就医体检的目的地。随着国家移民管理局新推6项支持海南自贸港建设的出入境政策措施落地，海南在“医疗+旅游+康养”融合赛道上再添新引擎。",
-      "publishedAt": "2026-12-19T07:48:19.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "description": "中新网北京12月19日电(记者 陈杭)未来五年，北京市东城区将健全“区级统揽调度、片区街道联动协同、社区多点触达”的三级网络。深化全市首个居家养老服务标准化项目建设，统一关键环节服务规范。巩固社区养老服务驿站10分钟步行可达全覆盖成效，探索“物业+养老”“家政+养老”，把助餐、助浴等服务嵌入街巷邻里。前瞻布局旅居康养，推动东城优质养老资源向环京延伸。",
+      "publishedAt": "2026-12-19T13:27:09.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "cns-finance-9c85a42dfe0f7367",
-      "sourceId": "cns-finance",
-      "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751599.shtml",
-      "channel": "财经",
+      "id": "cns-society-f881c5c746b59710",
+      "sourceId": "cns-society",
+      "title": "天津发布2026冬季文旅活动 四大系列500余项点亮冬日",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751771.shtml",
+      "channel": "趣事",
       "kind": "article",
-      "description": "中新网12月19日电 据商务部网站消息，商务部发布2026年第69号公告，公布对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定。",
-      "publishedAt": "2026-12-19T07:33:34.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "description": "中新网天津12月19日电 (记者 周亚强)2026天津市冬季文旅活动发布会19日在天津举行。活动以“冬日暖阳 津味绵长”为主题，推出“冬之韵、冬之趣、冬之雪、冬之味”四大系列500余项重点活动，并发布“津夜有约”跨年系列活动。",
+      "publishedAt": "2026-12-19T13:24:26.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "cns-finance-97bf480e58f74f34",
-      "sourceId": "cns-finance",
-      "title": "东航全球首架空地互联版国产大飞机C919飞抵澳门",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751592.shtml",
-      "channel": "财经",
+      "id": "cns-society-717c9f6f22c1b15b",
+      "sourceId": "cns-society",
+      "title": "西北唯一闽南风情灯会亮灯宁夏闽宁镇 冬日文旅持续升温",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751793.shtml",
+      "channel": "趣事",
       "kind": "article",
-      "description": "中新网上海12月19日电 (记者 殷立勤)12月19日，中国东方航空新开国产大飞机C919“上海浦东至澳门”定期航线。首航航班MU2007由东航全球首架空地互联版国产大飞机C919执飞，这标志着国产大飞机C919飞向澳门的第一条定期客运航线正式开通，东航完成国产大飞机C919航线网络在港、澳航点的全覆盖。",
-      "publishedAt": "2026-12-19T07:30:06.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "description": "中新网银川12月19日电 (记者 李佩珊)12月19日晚，“中国减贫地标”宁夏银川市永宁县闽宁镇内的“看见闽宁·戏剧村落”闽宁灯会正式亮灯。作为西北地区唯一闽南风情主题灯会，本次活动以“灯火映闽宁·入戏山海情”为主题，打造出“白天看戏、夜晚观灯”的宁夏冬季特色文旅新场景。",
+      "publishedAt": "2026-12-19T13:17:38.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-society-9ce40520ebcbdff3",
+      "sourceId": "cns-society",
+      "title": "破解县域资源短板 广东肇庆铺开中小学AI教育",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751791.shtml",
+      "channel": "趣事",
+      "kind": "article",
+      "description": "中新网肇庆12月19日电 (记者 蔡敏婕)广东省肇庆市启动中小学人工智能教育全覆盖项目，计划2027年起，该市中小学全面开设人工智能通识课，构建“小学感知体验、初中理解应用、高中设计创造”的梯度培养体系，用两到三年时间推进中小学人工智能教育全覆盖。",
+      "publishedAt": "2026-12-19T13:17:12.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-society-28bb1fba4afcdf10",
+      "sourceId": "cns-society",
+      "title": "宠物也能一起飞！外国网红博主在北京解锁出行新体验",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751790.shtml",
+      "channel": "趣事",
+      "kind": "article",
+      "description": "【全球南方Z世代看北京】宠物也能一起飞！外国网红博主在北京解锁出行新体验",
+      "publishedAt": "2026-12-19T13:16:10.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "cns-society-93755cf400e9d7fe",
+      "sourceId": "cns-society",
+      "title": "乌鲁木齐天山国际机场年旅客吞吐量突破3000万人次",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751789.shtml",
+      "channel": "趣事",
+      "kind": "article",
+      "description": "石榴云/新疆日报讯(记者 马伊宁报道)12月18日，乌鲁木齐天山国际机场年旅客吞吐量成功突破3000万人次。至此，乌鲁木齐天山国际机场正式跻身全国3000万级大型枢纽机场行列，成为继西安咸阳国际机场之后，西北区域又一座3000万级国际航空枢纽，标志着新疆亚欧门户复合型国际航空枢纽建设取得关键性突破。",
+      "publishedAt": "2026-12-19T13:02:19.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1192,7 +1312,7 @@
       "kind": "article",
       "description": "中新网长沙12月19日电 (唐小晴 汤俏)湖南张家界市2026年进校揽才活动(长沙站)19日在中南大学举行。",
       "publishedAt": "2026-12-19T12:56:43.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1204,7 +1324,7 @@
       "kind": "article",
       "description": "中新网上海12月19日电 (杨硕 李姝徵)2026浦东国际人才港论坛19日在上海张江科学会堂举行。论坛围绕青年创新创业、人工智能、集成电路等话题展开交流，多位创业者结合企业实践，分享浦东在产业协同、人才服务和创业空间等方面的探索。",
       "publishedAt": "2026-12-19T12:35:41.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1216,7 +1336,7 @@
       "kind": "article",
       "description": "中新网锡林郭勒12月19日电 题：草原上的“明星狗”：蒙古獒也有了自己的T台",
       "publishedAt": "2026-12-19T12:35:27.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1228,7 +1348,7 @@
       "kind": "article",
       "description": "中新网普洱12月19日电 题：在北回归线上的小城墨江，“烤”出一个暖冬",
       "publishedAt": "2026-12-19T12:33:21.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1240,7 +1360,7 @@
       "kind": "article",
       "description": "中新社广州12月19日电 (记者 王坚)强冷空气19日影响广东，全省气温明显下降。广东省气象部门介绍，19日14时15分广州最低气温跌至5.6℃；截至18时40分，全省有102个寒冷信号处于生效中。当日，国铁广州局有20对高铁列车停运。",
       "publishedAt": "2026-12-19T12:32:43.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1252,7 +1372,7 @@
       "kind": "article",
       "description": "中新网南昌12月19日电 (刘力鑫 陆逸)据中国铁路南昌局集团有限公司(以下简称“南铁”)发布的消息，为保障铁路运输安全，19日18时起，南铁启动二级应急处置，积极应对低温雨雪天气对铁路运输带来的不利影响。",
       "publishedAt": "2026-12-19T12:27:53.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1264,7 +1384,7 @@
       "kind": "article",
       "description": "中新网拉萨12月19日电 题：意大利博主瑞丽回忆镜头里的真实西藏：下次想替网友再多去探访",
       "publishedAt": "2026-12-19T12:26:31.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1276,7 +1396,7 @@
       "kind": "article",
       "description": "冬季天气寒冷，不少居民习惯紧闭门窗，但这也埋下了安全隐患。密闭环境中燃气、炭火使用不当，极易引发一氧化碳中毒。",
       "publishedAt": "2026-12-19T12:25:39.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1288,7 +1408,7 @@
       "kind": "article",
       "description": "“他们把家人的照片",
       "publishedAt": "2026-12-19T12:21:24.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1300,7 +1420,7 @@
       "kind": "article",
       "description": "中新网呼和浩特12月19日电 题：一锅年猪菜，炖着北方乡村的年味与乡愁",
       "publishedAt": "2026-12-19T12:09:46.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1312,7 +1432,7 @@
       "kind": "article",
       "description": "中新网鄂尔多斯12月19日电 题：古建里熬出“新味道”：一杯“王爷的茶”留住中外游客",
       "publishedAt": "2026-12-19T11:57:45.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1324,7 +1444,7 @@
       "kind": "article",
       "description": "中新网丽水12月19日电(周健)地处浙西南，浙江丽水“九山半水半分田”。受山地阻隔，医疗救援常常面临距离远、耗时长等难题。如何跨越山水之阻，一直是当地医疗界探索求解的课题。",
       "publishedAt": "2026-12-19T11:49:16.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1336,7 +1456,7 @@
       "kind": "article",
       "description": "中新网上海12月19日电 题：一拳一礼百余年 精武武术活在上海街巷里",
       "publishedAt": "2026-12-19T11:48:48.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1348,7 +1468,7 @@
       "kind": "article",
       "description": "中新网嘉兴12月19日电(傅飞扬)12月19日，“廿载立言守文脉 古镇续韵启未来——《西塘宣言》发表二十年文化交流活动”在浙江省嘉兴市嘉善县西塘镇举行。来自全国各地的专家学者齐聚江南水乡，共话古镇文脉保护的时代课题。",
       "publishedAt": "2026-12-19T11:41:26.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1360,7 +1480,7 @@
       "kind": "article",
       "description": "中新网韶关12月19日电 (记者 王坚)一辆邮车穿行在粤北韶关的盘山公路，把当地深山村庄与粤港澳大湾区市场连在了一起。今年以来，韶关把全面推进寄递物流“村村通”作为畅通城乡经济循环的抓手，构建县镇村三级寄递物流网络，打通城乡物流一体化“最后一公里”。",
       "publishedAt": "2026-12-19T11:15:18.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1372,7 +1492,7 @@
       "kind": "article",
       "description": "中新网南昌12月19日电 (记者 吴鹏泉)江西加入下雪“群聊”，该省多地19日迎来今冬第一场雪。江西交通部门全面压实除雪保畅、风险防控等各项工作，全力保障雪天安全顺畅通行。",
       "publishedAt": "2026-12-19T11:13:48.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1384,7 +1504,7 @@
       "kind": "article",
       "description": "中新网云南文山12月19日电 题：云南文山绘就幸福图景：民族团结兴边富民底气足",
       "publishedAt": "2026-12-19T11:13:40.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1396,139 +1516,19 @@
       "kind": "article",
       "description": "中新网长春12月19日电 (记者 郭佳)第五届中国式养老学术研讨会19日在吉林大学举行，来自中国高校及科研机构的150余位专家学者围绕“中国式养老与中国式现代化”主题，聚焦养老服务模式创新、制度建设、智慧养老等议题深入研讨。",
       "publishedAt": "2026-12-19T11:06:46.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-society-b3133ae9c14781c5",
-      "sourceId": "cns-society",
-      "title": "湖南东安农技专家支招 守护冬季“菜篮子”稳产保供",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751701.shtml",
-      "channel": "趣事",
-      "kind": "article",
-      "description": "中新网永州12月19日电 (唐小晴 唐涛华)受强冷空气影响，近日，湖南永州市东安县气温大幅下降。为防范低温寒潮，当地提前部署、主动应对，组织农技专家下沉田间地头，围绕果蔬防寒防冻、采收分拣、产销对接提供精准技术服务，全力保障冬季果蔬稳产保供。",
-      "publishedAt": "2026-12-19T11:05:48.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-society-90c6c5878007b6ad",
-      "sourceId": "cns-society",
-      "title": "“希望以后越来越好！”外国博主对北京科技发展很期待",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751671.shtml",
-      "channel": "趣事",
-      "kind": "article",
-      "description": "【全球南方Z世代看北京】“希望以后越来越好！”外国博主对北京科技发展很期待",
-      "publishedAt": "2026-12-19T10:58:09.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-society-45b979c1d9ffa95b",
-      "sourceId": "cns-society",
-      "title": "美在内蒙古｜草原之上 算力奔流",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751670.shtml",
-      "channel": "趣事",
-      "kind": "article",
-      "description": "辽阔北疆草原，不止有牧歌与风景，更升腾起生机勃勃的算力产业。本期节目人民网西班牙语外籍专家湖长明走进和林格尔新区“中国云谷”，这里是国家“东数西算”枢纽节点重要承载地。",
-      "publishedAt": "2026-12-19T10:57:33.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-society-9ee87dc956d56e24",
-      "sourceId": "cns-society",
-      "title": "广东水利系统多举措部署防御工作 应对低温冰冻天气",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751697.shtml",
-      "channel": "趣事",
-      "kind": "article",
-      "description": "中新网广州12月19日电 (记者 王坚)受强冷空气和西风槽共同影响，广东19日起出现一次明显大风降温过程。据广东省水利厅19日消息，该厅已发布关于做好全省水利行业低温冰冻天气灾害防御工作的通知。",
-      "publishedAt": "2026-12-19T10:48:35.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-society-5663abb18357f533",
-      "sourceId": "cns-society",
-      "title": "送公益体育课进校园 湖南社会体育指导员助力青少年健身",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751694.shtml",
-      "channel": "趣事",
-      "kind": "article",
-      "description": "中新网长沙12月19日电 (唐小晴 符洹雨)今年，湖南持续开展社会体育指导员志愿服务活动。近日，活动走进长沙市一中新华都学校，以“毽球传趣，篮球砺行”为主题，把专业公益体育课送进校园，让青少年近距离感受体育运动魅力。",
-      "publishedAt": "2026-12-19T10:31:38.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-society-01dec3d851601bc3",
-      "sourceId": "cns-society",
-      "title": "云南康养大学联盟在大理大学成立",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751692.shtml",
-      "channel": "趣事",
-      "kind": "article",
-      "description": "中新网云南大理12月19日电 (解蓉 李露璐)12月18日至19日，大理大学第二十三届“国际日”在云南省大理白族自治州举行，由该校牵头发起组建的云南康养大学联盟在活动中揭牌成立。",
-      "publishedAt": "2026-12-19T10:31:02.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-society-46cc552f30e35127",
-      "sourceId": "cns-society",
-      "title": "“欢乐冰雪季·秘境火山行” 启幕 乌兰哈达火山解锁冬日年味",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751686.shtml",
-      "channel": "趣事",
-      "kind": "article",
-      "description": "中新网乌兰察布12月19日电 (记者 张林虎)19日，“我在乌兰察布过大年”乌兰哈达火山“欢乐冰雪季·秘境火山行”启动仪式在内蒙古自治区乌兰察布市察右后旗举行，这标志着当地冬季文旅系列活动正式拉开帷幕。",
-      "publishedAt": "2026-12-19T10:23:33.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-society-3f1025f5170bac55",
-      "sourceId": "cns-society",
-      "title": "残疾人冷暖记心间 江苏南通精准服务办好惠残实事",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751685.shtml",
-      "channel": "趣事",
-      "kind": "article",
-      "description": "中新网南通12月19日电 题：残疾人冷暖记心间 江苏南通精准服务办好惠残实事",
-      "publishedAt": "2026-12-19T10:22:23.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-society-47df1f15c3254f03",
-      "sourceId": "cns-society",
-      "title": "云南通海兴蒙乡：南方高原上的蒙古族那达慕启幕",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751675.shtml",
-      "channel": "趣事",
-      "kind": "article",
-      "description": "中新网云南玉溪12月19日电 (佟薇)篝火晚会、民俗文化展演、民族团结摄影展……12月18日至20日，云南省玉溪市通海县兴蒙蒙古族乡第十六届那达慕大会举行。各族民众与省内外游客欢聚一堂，共赏湖山之美，共叙团结之情，共鉴喀卓风华。",
-      "publishedAt": "2026-12-19T10:09:26.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "cns-society-9515083852071206",
-      "sourceId": "cns-society",
-      "title": "外籍友人在苏州体验“冬至小团圆”",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751678.shtml",
-      "channel": "趣事",
-      "kind": "article",
-      "description": "中新网苏州12月19日电(记者 常慕城)冬至将至，冬酿酒里藏着桂花的甜香。",
-      "publishedAt": "2026-12-19T10:08:54.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
       "id": "npr-world-776dabb9ab45b78c",
       "sourceId": "npr-world",
-      "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+      "title": "As in-laws take their property, these widows have no time to mourn",
       "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
       "channel": "国际",
       "kind": "article",
       "description": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossess",
       "publishedAt": "2026-12-19T11:58:09.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1540,7 +1540,7 @@
       "kind": "article",
       "description": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious obj",
       "publishedAt": "2026-12-18T23:51:57.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1552,7 +1552,7 @@
       "kind": "article",
       "description": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralis",
       "publishedAt": "2026-12-18T11:00:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1564,7 +1564,7 @@
       "kind": "article",
       "description": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could dra",
       "publishedAt": "2026-12-18T10:00:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1576,7 +1576,7 @@
       "kind": "article",
       "description": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
       "publishedAt": "2026-12-18T09:11:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1588,7 +1588,7 @@
       "kind": "article",
       "description": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
       "publishedAt": "2026-12-18T09:06:24.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1600,7 +1600,7 @@
       "kind": "article",
       "description": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
       "publishedAt": "2026-12-17T22:09:22.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1612,7 +1612,7 @@
       "kind": "article",
       "description": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the stat",
       "publishedAt": "2026-12-17T12:13:24.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1624,7 +1624,7 @@
       "kind": "article",
       "description": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from",
       "publishedAt": "2026-12-17T10:22:33.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1636,7 +1636,259 @@
       "kind": "article",
       "description": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
       "publishedAt": "2026-12-17T09:26:44.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-a40f2f50ad933399",
+      "sourceId": "ithome-tech",
+      "title": "Epic 喜加一：《1000xRESIST》游戏免费领取",
+      "url": "https://www.ithome.com/1/044/633.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 20 日消息，Epic 今日送出的游戏是《1000xRESIST》， 限免截至 12 月 21 日 0:00 。 领取链接： 《1000xRESIST》 IT之家附《1000xRESIST》游戏简介： 《1000xRESIST》是一款扣人心弦的科幻冒险游戏。故事发生的年代不详；一场由外星入侵引发的疫病，将人类困在了地下。你名为“观察者”（",
+      "publishedAt": "2026-12-19T16:05:13.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-01a5e6d57e368e02",
+      "sourceId": "ithome-tech",
+      "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+      "url": "https://www.ithome.com/1/044/632.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了一个交互式 3D 模型，把零件怎么坏的、为什么会发出这种声音",
+      "publishedAt": "2026-12-19T15:40:38.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-626b0e0f4b2c64d7",
+      "sourceId": "ithome-tech",
+      "title": "科乐美 Style 商城遭未授权访问：最多约 224 万条注册信息或外泄，可追溯至 2003 年",
+      "url": "https://www.ithome.com/1/044/631.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，据科乐美数码娱乐 12 月 17 日公告，旗下日本在线商城“科乐美 Style”于 12 月 16 日遭第三方未授权访问，最多约 224 万条 注册信息存在外泄可能。 IT之家从公告获悉，可能涉及的注册信息涵盖 2003 年 7 月 24 日至 2026 年 12 月 16 日 的客户记录，包括姓名、出生日期、电话号码、地址",
+      "publishedAt": "2026-12-19T15:33:38.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-26381bc0b6ae8e9f",
+      "sourceId": "ithome-tech",
+      "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
+      "url": "https://www.ithome.com/1/044/630.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过游戏内邮件发放。 此次发放的补偿包括【助手简历集 ·5 星】与【无心谜题集 ·5 星】各一份，领取条件为完成「焚尽灰姑娘」第一幕「旧识与新交」第二节「档案」并解锁【破幕】功能。 官方同时披露，「限时剧",
+      "publishedAt": "2026-12-19T15:31:54.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-d2c26ae5b283b062",
+      "sourceId": "ithome-tech",
+      "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
+      "url": "https://www.ithome.com/1/044/629.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，特斯拉 CEO 马斯克今日发文称，二手特斯拉的价格正在快速上涨。其猜测，搭载 AI4 系统的 Model S 或 X 最终会超过其新车时的原价，因为它们已不再生产。一辆状况良好的原版特斯拉 Roadster 价格高于其新车价格。 今年 5 月，特斯拉确认将在 2026 年第二季度结束 Model S 与 Model X 生产",
+      "publishedAt": "2026-12-19T15:19:39.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-4b1759e617a037f6",
+      "sourceId": "ithome-tech",
+      "title": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元",
+      "url": "https://www.ithome.com/1/044/628.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，神舟电脑京东自营店新上架了一款搭载英特尔酷睿 i7-13650HX 处理器 + RTX 5070Ti 显卡的战神 T10 游戏本，定价为 10999 元。 京东 神舟（HASEE）战神 T10 16 英寸游戏本笔记本电脑 (i7-13650HX RTX 5070Ti 16G 1TB 180HZ) 10999 元 直达链接 英",
+      "publishedAt": "2026-12-19T15:19:12.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-c22df88971d8b54a",
+      "sourceId": "ithome-tech",
+      "title": "NEXON《洛奇英雄传：反抗命运》预告片发布：2027 年 1 月 7 日开启公测",
+      "url": "https://www.ithome.com/1/044/627.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，NEXON 于 12 月 18 日发布了《洛奇英雄传：反抗命运》公测预告片，宣布游戏将于 2027 年 1 月 7 日 11:00 开启公测，持续至 1 月 14 日 16:59，面向 PC 和 PS5 玩家开放，并支持跨平台联机。 此次公开的预告片以游戏战斗场面为主，再次展示了即将开启的测试安排。此前，NEXON 已在 1",
+      "publishedAt": "2026-12-19T15:10:11.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-8a8b3b0e68fedede",
+      "sourceId": "ithome-tech",
+      "title": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通",
+      "url": "https://www.ithome.com/1/044/618.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，中国科学院近代物理研究所今日宣布，近日，国家重大科技基础设施加速器驱动嬗变研究装置（CiADS）建设迎来里程碑节点， 超导直线加速器顺利实现全线真空贯通 。 IT之家获悉，本次全线真空贯通， 标志着世界上最大规模的强流质子超导直线加速器建成 ，加速器所有超导加速单元、束流管道、配套泵组与测量设备完成精准对接，整体达到超高真空",
+      "publishedAt": "2026-12-19T15:01:08.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-c3df790525659a59",
+      "sourceId": "ithome-tech",
+      "title": "华为鸿蒙平台适配游戏超 3.6 万款，玩家渗透率超 50%、付费率提升超 35%",
+      "url": "https://www.ithome.com/1/044/617.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，2026 鸿蒙游戏行业论坛 12 月 17 日在上海举行，由华为游戏中心主办。 据华为披露，截至 2026 年 11 月底，搭载 HarmonyOS 5 及以上的终端设备数已突破 1 亿。鸿蒙平台适配游戏突破 36000 款，超过 1000 家游戏厂商参与生态共建。 同时，鸿蒙玩家渗透率已超过 50%，鸿蒙游戏 ARPU（I",
+      "publishedAt": "2026-12-19T14:59:07.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-3a3b46752fd542dc",
+      "sourceId": "ithome-tech",
+      "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
+      "url": "https://www.ithome.com/1/044/616.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics / rattle），目前仍处于预览状态。 据项目 README 介绍，Rattle 是一门类似 Rust 的依赖类型（dependent type）语言，定位于高性能系统编程与形式",
+      "publishedAt": "2026-12-19T14:50:23.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-e900da2dfe48d572",
+      "sourceId": "ithome-tech",
+      "title": "BLG 连斩 4 支韩国队夺冠，《英雄联盟》S16 中国 LPL 纪录片《风起今朝》今日播出",
+      "url": "https://www.ithome.com/1/044/615.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，2026 全球总决赛 LPL 纪录片《风起今朝》今日 19:00 在B站上线播出， 该片记录了 LPL 赛区队伍在 2026 英雄联盟全球总决赛 中的征程，展现四支队伍一路的辗转起伏与团结突围。 IT之家注意到，《英雄联盟》2026 全球总决赛（S16）冠亚军决赛于 11 月 15 日落幕，来自中国 LPL 赛区的 BLG ",
+      "publishedAt": "2026-12-19T14:39:27.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-0ebeb76bf96c4149",
+      "sourceId": "ithome-tech",
+      "title": "先马推出平头哥 M2 MAX 海景房机箱：270° 无立柱设计，189 元",
+      "url": "https://www.ithome.com/1/044/614.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，先马平头哥 M2 MAX 海景版白色机箱已于京东开售，定价为 189 元。 这款机箱采用紧凑横向收窄设计，机身尺寸为 436×210×480mm，兼容立式 ATX、MATX、ITX 多种规格主板。机箱采用无立柱全景设计，实现 270° 超宽幅视野，正面与侧面玻璃形成零遮挡海景效果，能够完整展示内部 ARGB 灯效与装机作品。",
+      "publishedAt": "2026-12-19T14:37:05.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-659df51adc68d2e2",
+      "sourceId": "ithome-tech",
+      "title": "华为鸿蒙 HarmonyOS 再度颁奖，IT之家大魔导上台",
+      "url": "https://www.ithome.com/1/044/613.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，华为鸿蒙 Meet WITH HarmonyOS 圈层开发者年度论坛于今日（12 月 19 日）在湖北武汉举行， IT之家荣获 2026 年度「最佳体验打磨奖」 ！ IT之家 App 开发者 王志（大魔导） 登上领奖台，看看这帅气的面庞，用心做好产品的都是大帅哥。[可爱滑稽] 本次获奖，是华为鸿蒙对IT之家在鸿蒙应用体验优化",
+      "publishedAt": "2026-12-19T14:35:44.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-05babf2541a55516",
+      "sourceId": "ithome-tech",
+      "title": "2026 年电竞赛事奖金榜公布：《CS2》第一、《王者荣耀》第二、《英雄联盟》PC 第三",
+      "url": "https://www.ithome.com/1/044/612.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，据电竞数据统计机构 Esports Charts 公布的数据，2026 年《反恐精英 2》以 3,380.942 万美元 （IT之家注：现汇率约合 2.27 亿元人民币） 的赛事总奖金，位居全球电竞项目榜首。 在 PC 电竞项目中，《DOTA2》以 1,700.6221 万美元 （现汇率约合 1.14 亿元人民币） 排名第二",
+      "publishedAt": "2026-12-19T14:33:33.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-f3de316a82e2c0d3",
+      "sourceId": "ithome-tech",
+      "title": "国家能源局：全年用电量预计达 10.8 万亿千瓦时再创新高，煤电发电量占比历史性降至 50% 以下",
+      "url": "https://www.ithome.com/1/044/611.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，12 月 18 日，2027 年全国能源工作会议在北京召开。 数据显示，我国新能源装机规模预计年底将超过 21 亿千瓦， 煤电发电量占比历史性降至 50% 以下 ，全社会每发 10 度电有 4 度是绿电。 其中，光伏今年已成为装机第一大电源，预计年底装机达 13.8 亿千瓦，风电装机达 7.3 亿千瓦，风光装机占比接近 50",
+      "publishedAt": "2026-12-19T14:25:15.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-519830311625ce40",
+      "sourceId": "ithome-tech",
+      "title": "联想百应 AI 主机 D50 发布：AMD R5 3500U、16+500GB 存储，2999 元",
+      "url": "https://www.ithome.com/1/044/610.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，联想百应 AI 主机 D50 已上架京东开启预约，售价显示为 2999 元。 京东 联想百应 AI 主机 D50 商用办公台式电脑台式机主机 (AMD R5 3500U 16G 500G SSD win11 Agent) 三年质保 2999 元 直达链接 D50 采用 8L 小机箱，尺寸为 95mm×292.9mm×275m",
+      "publishedAt": "2026-12-19T14:21:58.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-ab028908087aefe6",
+      "sourceId": "ithome-tech",
+      "title": "网易云音乐鸿蒙版送福利：可畅听会员歌曲 30 天，黑胶 VIP 可升级 SVIP",
+      "url": "https://www.ithome.com/1/044/609.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，网易云音乐面向鸿蒙端全体用户推出年终福利，非会员可畅听会员歌曲 30 天 ，活动持续至 12 月 31 日。 IT 之家附各档权益如下： 非会员：畅听会员歌曲 30 天； 付费黑胶 VIP：直接升级 SVIP 30 天； 付费黑胶 SVIP：免费抽取 2 个限定装扮盲盒，并有机会获得价值 1299 元的华为 FreeClip",
+      "publishedAt": "2026-12-19T14:20:22.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-93891cb3453b9e3f",
+      "sourceId": "ithome-tech",
+      "title": "179 元利民 M16 BLACK 机箱发售：270° 海景房无立柱设计",
+      "url": "https://www.ithome.com/1/044/608.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，利民 M16 BLACK 高透无立柱中塔海景房机箱已于京东开售，定价为 199 元，首发 179 元。 这款中塔机箱支持 M-ATX 与 Mini-ITX 规格主板，内部空间兼容 180mm 高度 CPU 风冷散热器、380mm 长度显卡以及 160mm 长度 ATX 规格电源。 它采用高透无立柱设计，搭配双面钢化玻璃实现 ",
+      "publishedAt": "2026-12-19T13:59:26.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-d7c3f18507544782",
+      "sourceId": "ithome-tech",
+      "title": "小米 REDMI Note18 Pro 规格曝光：6.83 英寸 OLED 直屏，12 月 22 日发布",
+      "url": "https://www.ithome.com/1/044/607.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，博主 @熊猫很禿然 今日曝光 REDMI Note18 Pro 手机的部分规格，将于 12 月 22 日发布。 6.83 英寸 1.5K+120Hz OLED 直屏 天玑 7300e Ultra 处理器 9350mAh 电池 +45W 快充 IT之家注意到，REDMI Note 18 系列手机包含 Note 18、Note ",
+      "publishedAt": "2026-12-19T13:50:44.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-e2ad35facd3cffd5",
+      "sourceId": "ithome-tech",
+      "title": "科大讯飞推出 AI 鼠标 AM60：磁吸录音 + 数字激光演示器，到手 657 元",
+      "url": "https://www.ithome.com/1/044/606.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，科大讯飞推出录音鼠标 AM60，定价为 697 元，现已开始预售， 预售到手价 657 元 。 这款鼠标厚 12.5mm，重约 59g，采用环形镂空设计；该产品定位“一机三用”，将 AI 鼠标、数字激光演示器与 AI 录音笔整合为一体，面向移动办公、会议记录与汇报演示场景。 这款产品支持磁吸贴附手机背面进行近场拾音，也可放置",
+      "publishedAt": "2026-12-19T13:44:11.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "ithome-tech-1d6d4457394474d9",
+      "sourceId": "ithome-tech",
+      "title": "《双人成行 2》确认支持中文配音，2028 年登陆多平台",
+      "url": "https://www.ithome.com/1/044/605.htm",
+      "channel": "科技",
+      "kind": "article",
+      "description": "IT之家 12 月 19 日消息，游戏开发商 Hazelight Studios 于 12 月 18 日公布了新作《双人成行 2》的语言支持详情，确认本作支持中文配音。 官方表格共列出 18 种语言。全配音 + 字幕共 10 种：英语、法语、意大利语、德语、西班牙语（西班牙）、西班牙语（拉丁美洲）、巴西葡萄牙语、日语、 简体中文 、韩语；仅字幕共 8 种：波",
+      "publishedAt": "2026-12-19T13:40:51.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1648,19 +1900,19 @@
       "kind": "article",
       "description": "IT之家 12 月 19 日消息，泰坦军团 C34A1Q Plus 电竞显示器现已开售，标价 1110 元， 到手价 999 元 。 这款显示器搭载了一块 34 英寸 21:9 曲面 VA 面板，曲率为 1500R，分辨率为 3440×1440； 原生刷新率为 144Hz ，可超频至 150Hz； 亮度 320nits ，色域覆盖 95% DCI-P3、99",
       "publishedAt": "2026-12-19T12:56:57.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
       "id": "ithome-tech-1da777a43c383c98",
       "sourceId": "ithome-tech",
-      "title": "全新蔚来 ET5T 价格公布：租电 17.08 万元，整车购买 27.88 万元起",
+      "title": "全新蔚来 ET5T 正式发布：租电 17.08 万元、整车购买 27.88 万元起，2027 年 4 月交付",
       "url": "https://www.ithome.com/1/044/602.htm",
       "channel": "科技",
       "kind": "article",
-      "description": "IT之家 12 月 19 日现场消息，全新蔚来 ET5T 价格公布，IT之家汇总如下： 蔚来 ET5T 长续航豪华版（CLTC 续航 805km）：电池租用 17.08 万元起，整车购买 27.88 万元起 蔚来 ET5T 高性能签名版（CLTC 续航 755km）：电池租用 19.08 万元起，整车购买 29.88 万元起 蔚来 ET5T 等高线特别版（C",
+      "description": "IT之家 12 月 19 日现场消息，全新蔚来 ET5T 今日在武汉举办的 NIO Day 2026 上正式发布并开启预订。IT之家汇总价格如下： 蔚来 ET5T 长续航豪华版（CLTC 续航 805km）：电池租用 17.08 万元起，整车购买 27.88 万元起 蔚来 ET5T 高性能签名版（CLTC 续航 755km）：电池租用 19.08 万元起，整",
       "publishedAt": "2026-12-19T12:55:14.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1672,7 +1924,7 @@
       "kind": "article",
       "description": "IT之家 12 月 19 日消息，网易《逆水寒》手游今日官宣， 4.2.3 版本将上线双人动作的文字定制功能 。打下几个字，玩家就能为自己和搭子量身定制动作。 打开【动作】→【自定义】→【双人动作】，输入动作描述，智能生成后预览、保存，就能邀请身边的玩家一起演绎。 比如单膝跪地求婚、两人碰头、跳舞，都可以由玩家的创意实现。 此外，完成双人互动和学习任务， 还",
       "publishedAt": "2026-12-19T12:47:50.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1684,7 +1936,7 @@
       "kind": "article",
       "description": "IT之家 12 月 19 日消息，集英社今日在千叶幕张展览馆举行的 Jump Festa 2027 活动上公布了《火影忍者》新作《NARUTO-ナルト- SHADOW RISING》最新预告片。 据介绍，该作品由原作者岸本齐史亲自执笔，预计 2027 年在《周刊少年 Jump》开启短期周更连载，预计连载时间约半年。 据《火影忍者》官方介绍，新作故事发生在原作",
       "publishedAt": "2026-12-19T12:44:13.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1696,7 +1948,7 @@
       "kind": "article",
       "description": "IT之家 12 月 19 日消息，据博主 @体验more 今日曝光荣耀平板 X10 Note 规格，新品预计 12 月 25 日开售。 7.5 英寸 1080p 120Hz LCD 屏，16:9 比例 骁龙 4 Gen4， 45W 快充 +9000mAh 电池 前 5MP，后 50MP，177*101*7.9mm，278g， 侧边指纹，双扬，5G 双卡，NF",
       "publishedAt": "2026-12-19T12:41:32.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1708,7 +1960,7 @@
       "kind": "article",
       "description": "IT之家 12 月 19 日现场消息，全新 ET5T 今日在武汉举办的 NIO Day 2026 上正式亮相。相比现款车型，新车从车身尺寸到平台架构均发生了级别上的变化，定位由中型旅行车跃升为中大型旅行车。 全新 ET5T 将提供长续航豪华版、高性能签名版、等高线特别版三个版型，今晚 21:00 开启预订。 尺寸是此次换代最直观的变动。全新 ET5T 从中型",
       "publishedAt": "2026-12-19T12:34:47.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1720,259 +1972,7 @@
       "kind": "article",
       "description": "IT之家 12 月 19 日消息，复旦大学彭慧胜院士、孙雪梅教授团队提出了一种“以吃供电”（eat-to-power）的全新体内供电策略，开发出一种柔性、可吞服、可降解的锌–金“电池面条”（B-noodle）。相关成果于 12 月 17 日发表在 Science 上。 这种电池直径仅为 1 mm，长度为 5 cm，每天可提供超过 11 mWh 的电能，最高可",
       "publishedAt": "2026-12-19T12:16:37.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-a8db048c6a67a5c3",
-      "sourceId": "ithome-tech",
-      "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
-      "url": "https://www.ithome.com/1/044/595.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。 产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能力、低部署门槛与规模化交付能力，被定位为支撑具身智能从演示验",
-      "publishedAt": "2026-12-19T12:04:19.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-95788184cdb68015",
-      "sourceId": "ithome-tech",
-      "title": "100 条蔚来加电风景线达成，蔚来 2027 年目标新增 1000 座换电站",
-      "url": "https://www.ithome.com/1/044/594.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日现场消息，在今日举行的蔚来 NIO Day 2026 上，蔚来创始人、董事长、CEO 李斌宣布，100 条蔚来加电风景线达成。 据介绍，第 100 条蔚来加电风景线“G331 北国边境线”完整覆盖 G331 国道，东起辽宁丹东，西至新疆阿勒泰，全程 9,333 公里，沿线布局 46 座充换电站，横跨辽宁、吉林、黑龙江、内蒙古、甘肃",
-      "publishedAt": "2026-12-19T11:50:41.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-112a70c92859828f",
-      "sourceId": "ithome-tech",
-      "title": "网易云音乐完成鸿蒙全智能手表版本开发，已上线 AppGallery",
-      "url": "https://www.ithome.com/1/044/593.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，网易云音乐今日完成鸿蒙全智能手表版本开发，已上线全智能手表 App Gallery。 IT之家注意到，网易云音乐鸿蒙版于今年 9 月全面上线，功能体验更完整，核心听歌体验、社区互动体验全适配； 同时完成手机、折叠屏、平板多终端适配 ，用户可无缝体验跨端听歌。用户在华为应用市场搜索“网易云音乐”即可下载体验。 据悉，鸿蒙版 A",
-      "publishedAt": "2026-12-19T11:40:33.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-d707f2d319adb09f",
-      "sourceId": "ithome-tech",
-      "title": "总部设中国上海，世界人工智能合作组织进入实体化运行新阶段",
-      "url": "https://www.ithome.com/1/044/591.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，据央视新闻报道，12 月 19 日，世界人工智能合作组织理事会全体会议在上海举行。会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕 2027 年合作组织重点工作进行深入交流，形成广泛共识，标志着 世界人工智能合作组织进入实体化运行 的新阶段。 IT之家注意到，2025 年 7 月 26 日，中国政府倡议成立",
-      "publishedAt": "2026-12-19T11:22:28.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-c58af27654ffa6c1",
-      "sourceId": "ithome-tech",
-      "title": "微软收紧 Win11 驱动签名：2027 年下半年起须获 WHCP 认证",
-      "url": "https://www.ithome.com/1/044/590.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，微软于当地时间 12 月 18 日在官方博客发文，宣布将调整 Windows 驱动程序的签名与认证要求。 从 2027 年下半年开始，所有面向零售版 Windows 设备发布的正式驱动程序，都必须通过硬件实验室工具包（HLK）测试，并获得 Windows 硬件兼容性计划（WHCP）认证，以提高驱动程序的安全性、兼容性和可靠性",
-      "publishedAt": "2026-12-19T11:16:33.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-2421ce7f26db5a01",
-      "sourceId": "ithome-tech",
-      "title": "旧基准因漏洞退役：OpenAI GPT-6.3 Astra 仍能够以逾 5 倍估值优势领跑 Vending-Bench 3，赚钱能力远超 Claude Fable 5.2",
-      "url": "https://www.ithome.com/1/044/589.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，人工智能研究机构 Andon Labs 今日宣布推出新一代 AI 商业经营评测基准 Vending-Bench 3，用于评估 AI 智能体经营企业的能力。 OpenAI 的 GPT-6.3 Astra 在该测试中以 73596 美元的平均企业估值位居榜首，相当于第二名 Claude Fable 5.2 的 5.7 倍。这一成",
-      "publishedAt": "2026-12-19T11:01:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-51369d3f737357e2",
-      "sourceId": "ithome-tech",
-      "title": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%",
-      "url": "https://www.ithome.com/1/044/588.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径， Anthropic 将其 76% 的算力投入到模型训练、研发及内部使用中 ；相比之下，Meta 的这一比例约为 64%，谷歌则为 40%。 根据预测，到 2028 年底，Anthropic 用于训练、研发及内部使用",
-      "publishedAt": "2026-12-19T10:59:27.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-acf7c1ccc996dfff",
-      "sourceId": "ithome-tech",
-      "title": "支持 iPhone AVS + 华为 66W + 小米 67W：绿联 70W 快充头 99 → 75 元国补直降",
-      "url": "https://www.ithome.com/1/044/303.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "绿联 70W 全协议快充头官方定价 99 元，尺寸 40.4*33*31mm，净重约 75g，非常小巧。 支持协议： PD3.2（苹果 AVS 至高 70W） 66W 华为超级快充 67W 小米澎湃有线秒充 QC3.0 PPS Apple 2.4A、FCP、SCP、AFC 等快充 今日京东国补后 仅需 75 元 ，支持包邮次日达，有需求的小伙伴可以囤一个： ",
-      "publishedAt": "2026-12-18T12:05:21.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-1046926cd9548020",
-      "sourceId": "ithome-tech",
-      "title": "拒绝 Cookie 只是走过场？OpenDingo 实测 42% 的网站仍追踪、近半在确认前就已启动",
-      "url": "https://www.ithome.com/1/044/567.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，网站检测机构 OpenDingo 于 2026 年 11 月至 12 月从欧盟访问视角对 40,215 个网站进行了检测，并在其研究报告中指出，在显示 Cookie 横幅且确认“全部拒绝”点击生效的 9,260 个网站中， 41.9%（3,877 个）在用户拒绝后仍继续加载知名第三方追踪服务 。 IT之家注：这次测试的 40",
-      "publishedAt": "2026-12-19T10:29:12.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-3561a7c281e9f5a1",
-      "sourceId": "ithome-tech",
-      "title": "虚拟偶像粉丝圈网暴背后：央视揭秘“网络开盒”黑产链条，涉案信息达 6 亿余组",
-      "url": "https://www.ithome.com/1/044/564.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，央视《今日说法》披露了一起粉丝圈网暴背后的“网络开盒”黑产链条。 在这一案例中，演员小雨（化名）因粉丝站队纷争被“开盒”，个人信息遭公开传播，涉案人员最终被全链条打击。 据央视介绍，小雨是某虚拟偶像团体成员，该团体全平台粉丝超过 100 万。2023 年起，粉丝间的攻击和谩骂让小雨成为被“开盒”对象，其身份证、电话、家庭住址",
-      "publishedAt": "2026-12-19T10:28:30.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-57724aa2137d65a6",
-      "sourceId": "ithome-tech",
-      "title": "神舟战神 S8 游戏本带回“i7-13700H + 16G + 500G + RTX 4060“规格，8399 元",
-      "url": "https://www.ithome.com/1/044/549.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，神舟战神 S8 游戏本重新上架了一款搭载英特尔酷睿 i7-13700H 处理器 + 16GB 内存 + 500GB 固态硬盘 + RTX 4060 显卡的版本，定价为 8399 元。 京东 神舟（HASEE）战神 S8 13 代酷睿 i7 15.6 英寸游戏本笔记本电脑 (i7-13700H RTX4060 16G 500G",
-      "publishedAt": "2026-12-19T10:06:09.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-1c4fc11a00e40fe8",
-      "sourceId": "ithome-tech",
-      "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
-      "url": "https://www.ithome.com/1/044/548.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，据扬子晚报，12 月 17 日，2026 年度游戏行业精选案例成果交流会在上海市西岸国际会展中心举行。 本次游戏论坛上，AI 一词出现的频率很高，谈及 AI 技术在游戏研发中的应用变化，米哈游公共事务总监高明静表示，前些年 AI 更多停留在概念层面与单点工具属性，如今已经深度融入内容生产的全流程管线。 高明静介绍，米哈游始终",
-      "publishedAt": "2026-12-19T10:04:45.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-6a0ce4d75d1fd0d2",
-      "sourceId": "ithome-tech",
-      "title": "创历史同期新高！今年 1 至 11 月全国铁路发送旅客 45 亿人次，同比增长 5.1%",
-      "url": "https://www.ithome.com/1/044/547.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，据“中国铁路”官方公众号 12 月 18 日公告，2026 年 1 至 11 月，全国铁路累计发送旅客 45 亿人次 ，同比增长 5.1%，创历史同期新高；日均安排开行旅客列车 11618 列，同比增长 5.0%。铁路部门保持普速旅客列车开行规模，持续开好公益性“慢火车”。 IT之家从公告获悉，1 至 11 月全国铁路累计开",
-      "publishedAt": "2026-12-19T09:58:19.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-c1469f39a15159d4",
-      "sourceId": "ithome-tech",
-      "title": "消息称 1.8 亿像素富士中画幅相机“GFX180”将于明年上半年发布",
-      "url": "https://www.ithome.com/1/044/546.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，Fuji Rumors 于当地时间 12 月 17 日爆料，据可靠消息来源透露， 富士“GFX180”中画幅相机计划于 2027 年上半年发布 。 今年年初，Fuji Rumors 就曾爆料，富士将发布中画幅 GFX 系列相机（暂称为富士 GFX180），采用 1.8 亿像素传感器。 IT之家注意到，在 12 月 2 日举行",
-      "publishedAt": "2026-12-19T09:48:37.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-3f21040fbaa2854f",
-      "sourceId": "ithome-tech",
-      "title": "支持 AI Agent 管理网盘：夸克 SVIP 年末 8.5 元 / 月低过 11.11",
-      "url": "https://www.ithome.com/1/044/467.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "夸克 SVIP 年卡官方定价 300 元，日常大促价 158 元 / 年、25 元 / 月。 今日双年卡 + 15 天卡仅需 208 元 ，折合 8.5 元 / 月 ，每年仅需 101.9 元 ： 天猫 夸克网盘 SVIP 超级会员 2 年卡 赠 15 天卡 折后 208 元 直达链接 夸克目前已经支持 AI Agent 管理网盘，接入后，直接在你的 AI ",
-      "publishedAt": "2026-12-19T04:56:44.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-5608688a5491a221",
-      "sourceId": "ithome-tech",
-      "title": "马斯克再谈中国市场：最大且最具挑战性，对中国怀有极大的敬意",
-      "url": "https://www.ithome.com/1/044/544.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，特斯拉 CEO 埃隆・马斯克今日在 X 上谈及中国市场时表示，中国是世界上最大、最具挑战性的市场，并称自己对中国怀有极大的敬意。 IT之家注意到，此次互动源于一位网友发布的帖子。该网友称，特斯拉 Model Y 是中国销量第一的新车车型，无论按照营收还是毛利率计算均位居榜首，Model 3 则排名第二。马斯克回应称：“中国是",
-      "publishedAt": "2026-12-19T09:44:34.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-c890574860c52be6",
-      "sourceId": "ithome-tech",
-      "title": "月之暗面首款 Flash 级模型：Kimi K3.2 Flash 曝光，保留百万上下文",
-      "url": "https://www.ithome.com/1/044/543.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，X 平台博主 @lyraxana 爆料称，Kimi K3.2 Flash 已经部署，目前正由早期测试者进行测试。 据悉，这是月之暗面推出的首款 Flash 级模型，在保留 1M 完整上下文窗口的同时，具备了视觉、视频处理及推理能力。 博主此前还表示，Kimi K3.2 在内部完成了最后一个关键节点，预计于本月发布。 IT之家",
-      "publishedAt": "2026-12-19T09:37:54.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-634903e889225383",
-      "sourceId": "ithome-tech",
-      "title": "399 → 289 元：酷态科 15 号超级电能站直降，140W 快充 + 双无线充电",
-      "url": "https://www.ithome.com/1/044/542.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "酷态科现已推出 15 号超级电能站 2025 年 10 月 20 日开售，支持小米 120W MAX 澎湃秒充、MacBook Pro 16 140W 快充， 官方定价 449 元，首发价 399 元 。 今日京东自营按下方步骤下单仅需 289 元，有需求的小伙伴可以关注下： 点击下方卡片后 → 加购物车 1 件 加车后，回到京东 App 首页，点击“ 国家",
-      "publishedAt": "2026-12-19T09:30:30.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-dcfabeac5acf3830",
-      "sourceId": "ithome-tech",
-      "title": "我国长六改火箭成功发射遥感五十号 05 星：500 公里太阳同步轨道，运载能力不低于 6.5 吨",
-      "url": "https://www.ithome.com/1/044/541.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，据中国航天科技集团，12 月 19 日 01 时 12 分，长征六号改运载火箭在太原卫星发射中心点火起飞，随后成功将遥感五十号 05 星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。 IT之家查询获悉，遥感五十号 05 星由中国航天科技集团有限公司八院抓总研制，主要用于 国土普查、农作物估产和防灾减灾 等领域。 长六",
-      "publishedAt": "2026-12-19T09:26:45.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-4b3423607ec8bd3a",
-      "sourceId": "ithome-tech",
-      "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
-      "url": "https://www.ithome.com/1/044/536.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次， 日均用户 203.3 万人 ，活跃用户 63.1 万人。 报道称，作为该服务",
-      "publishedAt": "2026-12-19T09:21:59.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "ithome-tech-729f79d7895bf6ef",
-      "sourceId": "ithome-tech",
-      "title": "某国产旗舰手机电池方案曝光：12000mAh 单电芯 + 100W 快充",
-      "url": "https://www.ithome.com/1/044/535.htm",
-      "channel": "科技",
-      "kind": "article",
-      "description": "IT之家 12 月 19 日消息，数码博主 @数码闲聊站 今日发文，自称是替某厂商的产品经理发布需求调研。 据介绍，这家未具名厂商目前正在开发的一款旗舰手机主要有两套大容量电池方案正在考虑中，分别采用 10000mAh 双电芯和 12000mAh 单电芯设计。 据博主透露，方案 A 为 10000mAh 双电芯电池，支持 120W 快充，机身厚度为 8.5m",
-      "publishedAt": "2026-12-19T09:14:26.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -1987,9 +1987,9 @@
       "author": "Flicker2045",
       "description": "《万妖城怪谈》第三话|《我家闹人了》 本作品使用@LibTV制作 六岁那年，张大宝说自己床底下有鬼，全家都不信。二十六年后，那只鬼跑去报了案。“我家闹人了!”",
       "rank": 1,
-      "heat": "450万 播放",
+      "heat": "477万 播放",
       "publishedAt": "2026-12-17T06:22:34.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-6d3c85d8a9ae606e",
@@ -2003,25 +2003,25 @@
       "author": "时命AIGC",
       "description": "本视频由Seko生成 苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随。",
       "rank": 2,
-      "heat": "313万 播放",
+      "heat": "335万 播放",
       "publishedAt": "2026-12-17T15:10:23.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "bilibili-rank-8748786f273ca450",
+      "id": "bilibili-rank-80380c61dbc3097e",
       "sourceId": "bilibili-rank",
-      "title": "大牙 || 27考研政治——分析题抄材料教程！",
-      "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
+      "title": "“雨爱，但是冻雨”",
+      "url": "https://www.bilibili.com/video/BV1kcUvzuEuW",
       "channel": "趣事",
       "kind": "video",
-      "bvid": "BV1R9mSzKET1",
-      "image": "https://i1.hdslb.com/bfs/archive/5a1a954f6a5b21e2a98441a5550dac0b9f0c9806.jpg",
-      "author": "大牙考研",
-      "description": "",
+      "bvid": "BV1kcUvzuEuW",
+      "image": "https://i0.hdslb.com/bfs/archive/33deed6b1380d5d0d81e7ebfe3282fc4ae33aec8.jpg",
+      "author": "十五的月亮廿九圆",
+      "description": "又到了可以冰冰冰的时候，视频无后期调音，音量后期放大8倍，依旧夜深人静的时候录的视频，光线太暗开了个手电筒",
       "rank": 3,
-      "heat": "365万 播放",
-      "publishedAt": "2026-12-16T13:33:36.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "heat": "468万 播放",
+      "publishedAt": "2026-12-18T10:37:29.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-72373484f5c3f770",
@@ -2035,25 +2035,9 @@
       "author": "江肥肠",
       "description": "模板参考：@晓晨Momore",
       "rank": 4,
-      "heat": "261万 播放",
+      "heat": "272万 播放",
       "publishedAt": "2026-12-16T13:57:30.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-80380c61dbc3097e",
-      "sourceId": "bilibili-rank",
-      "title": "“雨爱，但是冻雨”",
-      "url": "https://www.bilibili.com/video/BV1kcUvzuEuW",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV1kcUvzuEuW",
-      "image": "https://i0.hdslb.com/bfs/archive/33deed6b1380d5d0d81e7ebfe3282fc4ae33aec8.jpg",
-      "author": "十五的月亮廿九圆",
-      "description": "又到了可以冰冰冰的时候，视频无后期调音，音量后期放大8倍，依旧夜深人静的时候录的视频，光线太暗开了个手电筒",
-      "rank": 5,
-      "heat": "411万 播放",
-      "publishedAt": "2026-12-18T10:37:29.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-c63b1df7922cb5fb",
@@ -2066,42 +2050,26 @@
       "image": "https://i2.hdslb.com/bfs/archive/42b64ba94ae5794fc1802b16a61ddaff63a5c22c.jpg",
       "author": "哦呼w",
       "description": "感谢 @我bilibilionly投了 支持 填词/作曲：哦呼w 编曲：疯猴pme 后期：K_Lacid 分镜|监修:33 画师：33,青白聿，洛塔甜塔，星择，AkaBoU，玄笙，肆夜，七言不绝诗，秦梦穗，木子雨霖，星野。",
-      "rank": 6,
-      "heat": "63.6万 播放",
+      "rank": 5,
+      "heat": "73.4万 播放",
       "publishedAt": "2026-12-18T08:41:29.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "bilibili-rank-2809b455dc1cde64",
+      "id": "bilibili-rank-4256544cad7ee18b",
       "sourceId": "bilibili-rank",
-      "title": "谁给黑粉说我死了的",
-      "url": "https://www.bilibili.com/video/BV1fcmfzYEoR",
+      "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
+      "url": "https://www.bilibili.com/video/BV1cfUezrEzt",
       "channel": "趣事",
       "kind": "video",
-      "bvid": "BV1fcmfzYEoR",
-      "image": "https://i0.hdslb.com/bfs/archive/a067cd293d2f9a67a37be94a71973cd246bc8011.jpg",
-      "author": "逗比的雀巢",
-      "description": "感觉我的粉丝都是来看我笑话的",
-      "rank": 7,
-      "heat": "146万 播放",
-      "publishedAt": "2026-12-17T12:29:45.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-ab928533ab3e6c14",
-      "sourceId": "bilibili-rank",
-      "title": "毁灭博士喝大了！非得跟他们打",
-      "url": "https://www.bilibili.com/video/BV16EmUz3EH1",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV16EmUz3EH1",
-      "image": "https://i0.hdslb.com/bfs/archive/5d5cfa8e04c7001f0929fe26032d8a3cc15b8f22.jpg",
-      "author": "特效小哥studio",
-      "description": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
-      "rank": 8,
-      "heat": "350万 播放",
-      "publishedAt": "2026-12-16T09:44:02.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "bvid": "BV1cfUezrEzt",
+      "image": "https://i1.hdslb.com/bfs/archive/4c45bc0d8408a08c61dbff03ca76ecc7a751b9be.jpg",
+      "author": "在下老酷",
+      "description": "这期真给我做爽了，弥补了我小时候感觉最终决战不够爽的遗憾",
+      "rank": 6,
+      "heat": "176万 播放",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-204736362757d139",
@@ -2114,10 +2082,42 @@
       "image": "https://i2.hdslb.com/bfs/archive/b8759e31f367e50972e3160fbfb6b23c67cb7f0f.jpg",
       "author": "橙岚ck",
       "description": "-",
-      "rank": 9,
-      "heat": "133万 播放",
+      "rank": 7,
+      "heat": "146万 播放",
       "publishedAt": "2026-12-18T02:53:05.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-8748786f273ca450",
+      "sourceId": "bilibili-rank",
+      "title": "大牙 || 27考研政治——分析题抄材料教程！",
+      "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1R9mSzKET1",
+      "image": "https://i1.hdslb.com/bfs/archive/5a1a954f6a5b21e2a98441a5550dac0b9f0c9806.jpg",
+      "author": "大牙考研",
+      "description": "",
+      "rank": 8,
+      "heat": "366万 播放",
+      "publishedAt": "2026-12-16T13:33:36.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-2809b455dc1cde64",
+      "sourceId": "bilibili-rank",
+      "title": "谁给黑粉说我死了的",
+      "url": "https://www.bilibili.com/video/BV1fcmfzYEoR",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1fcmfzYEoR",
+      "image": "https://i0.hdslb.com/bfs/archive/a067cd293d2f9a67a37be94a71973cd246bc8011.jpg",
+      "author": "逗比的雀巢",
+      "description": "感觉我的粉丝都是来看我笑话的",
+      "rank": 9,
+      "heat": "152万 播放",
+      "publishedAt": "2026-12-17T12:29:45.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-ecefb77fdce722a0",
@@ -2131,73 +2131,9 @@
       "author": "Foyege弗曳哥",
       "description": "感谢@伊赫也是老贝 伊赫老师的R&B Way歌曲！ PART 4将会以三部曲的形式结束，感谢大家的支持",
       "rank": 10,
-      "heat": "200万 播放",
+      "heat": "217万 播放",
       "publishedAt": "2026-12-18T10:30:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-4256544cad7ee18b",
-      "sourceId": "bilibili-rank",
-      "title": "承太郎 vs DIO 这将是你见过最爽的开罗决战！【年度动画巡礼】",
-      "url": "https://www.bilibili.com/video/BV1cfUezrEzt",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV1cfUezrEzt",
-      "image": "https://i1.hdslb.com/bfs/archive/4c45bc0d8408a08c61dbff03ca76ecc7a751b9be.jpg",
-      "author": "在下老酷",
-      "description": "这期真给我做爽了，弥补了我小时候感觉最终决战不够爽的遗憾",
-      "rank": 11,
-      "heat": "151万 播放",
-      "publishedAt": "2026-12-18T11:00:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-20391585d2fe1001",
-      "sourceId": "bilibili-rank",
-      "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
-      "url": "https://www.bilibili.com/video/BV1WEmXzoEGc",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV1WEmXzoEGc",
-      "image": "https://i1.hdslb.com/bfs/archive/9465a20b51d68b11d695e25c98c77e457be31dc7.jpg",
-      "author": "Crazy-face",
-      "description": "-",
-      "rank": 12,
-      "heat": "333万 播放",
-      "publishedAt": "2026-12-17T03:10:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-0fb2d75e1a0b6af9",
-      "sourceId": "bilibili-rank",
-      "title": "“起初人们以为只是一场普通的雪...”",
-      "url": "https://www.bilibili.com/video/BV1GwUPzuE2a",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV1GwUPzuE2a",
-      "image": "https://i0.hdslb.com/bfs/archive/9306634853aa80454a20f97c3b4f1cbc644efc56.jpg",
-      "author": "唯美风景线",
-      "description": "“起初人们以为只是一场普通的雪...” 歌曲名：认真的雪，歌手名：薛之谦，专辑名：薛之谦",
-      "rank": 13,
-      "heat": "512万 播放",
-      "publishedAt": "2026-12-15T03:55:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-5b7f29b6432dbea0",
-      "sourceId": "bilibili-rank",
-      "title": "我 要 打 响 指 了！",
-      "url": "https://www.bilibili.com/video/BV1uymUzWE3f",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV1uymUzWE3f",
-      "image": "https://i2.hdslb.com/bfs/archive/6c82aba9d822a3b7ab4d50a76ce9b36dbc8f36a9.jpg",
-      "author": "哈米伦的弄笛者",
-      "description": "绝对的强者 由此而生的孤独 接下来教会你爱为何物的将会是",
-      "rank": 14,
-      "heat": "165万 播放",
-      "publishedAt": "2026-12-16T09:30:16.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-ebf97237f0be0442",
@@ -2210,10 +2146,42 @@
       "image": "https://i2.hdslb.com/bfs/archive/228c2a2c0e25e298f2de95488a894c8ba1e9df78.jpg",
       "author": "绝区零",
       "description": "十万次心跳的声音替我铭记 挚爱你 十万次刻意去回避 为何一转眼又再别离 ▼ 制作名单 制作人：杨武韬 演唱：于梓贝 作词：于梓贝 作曲：杨武韬 / 于梓贝 编曲：杨武韬 吉他：雷十一 人声编辑：叶进贤 混音/母带：Simon Li —— 欢迎来到新艾利都！—— ▼《绝区零》3.4版本「长日终尽」现已上线！ 限定S级全新虚狩、首位结使代理人「挽昼」&「知更鸟」",
-      "rank": 15,
-      "heat": "54.2万 播放",
+      "rank": 11,
+      "heat": "71.9万 播放",
       "publishedAt": "2026-12-19T04:00:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-ab928533ab3e6c14",
+      "sourceId": "bilibili-rank",
+      "title": "毁灭博士喝大了！非得跟他们打",
+      "url": "https://www.bilibili.com/video/BV16EmUz3EH1",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV16EmUz3EH1",
+      "image": "https://i0.hdslb.com/bfs/archive/5d5cfa8e04c7001f0929fe26032d8a3cc15b8f22.jpg",
+      "author": "特效小哥studio",
+      "description": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "rank": 12,
+      "heat": "364万 播放",
+      "publishedAt": "2026-12-16T09:44:02.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-20391585d2fe1001",
+      "sourceId": "bilibili-rank",
+      "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
+      "url": "https://www.bilibili.com/video/BV1WEmXzoEGc",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1WEmXzoEGc",
+      "image": "https://i1.hdslb.com/bfs/archive/9465a20b51d68b11d695e25c98c77e457be31dc7.jpg",
+      "author": "Crazy-face",
+      "description": "-",
+      "rank": 13,
+      "heat": "351万 播放",
+      "publishedAt": "2026-12-17T03:10:00.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-82cef3cbb45a032b",
@@ -2226,26 +2194,10 @@
       "image": "https://i0.hdslb.com/bfs/archive/8ba8d5ccb8b7f76aeb4dd6dc0493e1e1fceb7229.jpg",
       "author": "YuH_ChiliChill",
       "description": "@我bilibilionly投了 等我唱完这首歌， 明天我又会是什么角色。 音乐制作：ChiliChill乐团 演唱：宴宁 | 鹿喑kana 美术：沙萝 视频制作：质素镜域 弦乐监制：胡静成 弦乐录音：王小四@金田录音棚 弦乐演奏：国际首席爱乐乐团 贝斯演奏：山口进也 混音：ChiliChill 母带：Ted Jensen",
-      "rank": 16,
-      "heat": "42.5万 播放",
+      "rank": 14,
+      "heat": "47.6万 播放",
       "publishedAt": "2026-12-18T04:04:24.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-addd4345941d7ca0",
-      "sourceId": "bilibili-rank",
-      "title": "《长官我不想干了》",
-      "url": "https://www.bilibili.com/video/BV1ogmQzVERc",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV1ogmQzVERc",
-      "image": "https://i0.hdslb.com/bfs/archive/6051b1d055e8fe18e36cc480fd63aaf7715bc0f2.jpg",
-      "author": "伤心欲茄222",
-      "description": "-",
-      "rank": 17,
-      "heat": "228万 播放",
-      "publishedAt": "2026-12-17T04:00:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-efe495a2fabea207",
@@ -2258,42 +2210,90 @@
       "image": "https://i1.hdslb.com/bfs/archive/ce1dc218a03a0db4ddea0d6d2acf5e3cd4250b20.jpg",
       "author": "土豆味小哲",
       "description": "全程使用Claude Fable 5.2+GPT6.3 Astra开发~ 三连+关注即可畅玩所有模式！ 游玩链接：https://www.bilibili.com/toy/potatoepic",
-      "rank": 18,
-      "heat": "26.1万 播放",
+      "rank": 15,
+      "heat": "29.8万 播放",
       "publishedAt": "2026-12-18T10:01:39.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "bilibili-rank-056d84c5e727b49f",
+      "id": "bilibili-rank-addd4345941d7ca0",
       "sourceId": "bilibili-rank",
-      "title": "点击看我的回应。",
-      "url": "https://www.bilibili.com/video/BV1zYCXzkEX9",
+      "title": "《长官我不想干了》",
+      "url": "https://www.bilibili.com/video/BV1ogmQzVERc",
       "channel": "趣事",
       "kind": "video",
-      "bvid": "BV1zYCXzkEX9",
-      "image": "https://i1.hdslb.com/bfs/archive/b6421d6dd978625f474b01448dc50422dab76295.jpg",
-      "author": "日食记",
-      "description": "",
+      "bvid": "BV1ogmQzVERc",
+      "image": "https://i0.hdslb.com/bfs/archive/6051b1d055e8fe18e36cc480fd63aaf7715bc0f2.jpg",
+      "author": "伤心欲茄222",
+      "description": "-",
+      "rank": 16,
+      "heat": "243万 播放",
+      "publishedAt": "2026-12-17T04:00:00.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-0fb2d75e1a0b6af9",
+      "sourceId": "bilibili-rank",
+      "title": "“起初人们以为只是一场普通的雪...”",
+      "url": "https://www.bilibili.com/video/BV1GwUPzuE2a",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1GwUPzuE2a",
+      "image": "https://i0.hdslb.com/bfs/archive/9306634853aa80454a20f97c3b4f1cbc644efc56.jpg",
+      "author": "唯美风景线",
+      "description": "“起初人们以为只是一场普通的雪...” 歌曲名：认真的雪，歌手名：薛之谦，专辑名：薛之谦",
+      "rank": 17,
+      "heat": "536万 播放",
+      "publishedAt": "2026-12-15T03:55:00.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-58917316550ecbd5",
+      "sourceId": "bilibili-rank",
+      "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
+      "url": "https://www.bilibili.com/video/BV1FLU8zsEkD",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1FLU8zsEkD",
+      "image": "https://i0.hdslb.com/bfs/archive/8315a02e1e44af017c4abf534076fbb8d0f346cb.jpg",
+      "author": "抽乐个大象",
+      "description": "中文原版 BV1bW411n7fY 英文填词 BV1Et411H79x 音乐基底 av18521530 感谢各位B站前辈大佬们的精彩创作！ 上一期重制的《bad guy 大忽悠》承蒙大家厚爱，索性这次就玩把更大的，咱也算是参与了一个多亿的项目了。 都说超级碗是美国春晚，那这回干脆中美合办，强强联合，给大家整一场真正的「超级春碗」！ 让世界听见铁岭的声音！ M",
+      "rank": 18,
+      "heat": "154万 播放",
+      "publishedAt": "2026-12-18T04:14:08.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-efef5fe55143f753",
+      "sourceId": "bilibili-rank",
+      "title": "酒鬼女神OP｜但是纯手绘亿帧版 【bilibilionly同人扶持计划】",
+      "url": "https://www.bilibili.com/video/BV1kZUez3EQW",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1kZUez3EQW",
+      "image": "https://i1.hdslb.com/bfs/archive/cbf606b832348082273ad3e8f2332a132aaadb2a.jpg",
+      "author": "蹦蹦是天才呐",
+      "description": "看到简介的小伙伴拜托在弹幕发“看到最后”万分感谢呀 （看到视频最后有惊喜哦～） 没有AI，只有一笔一画 如果大家喜欢蹦蹦这期视频 希望可以获得大家的三连 可以点个关注那我会开心的一个晚上睡不着的～ 特别感谢@莫雪璃1 灵感提供～以及制作帮助～ 视频部分灵感源于以下up～ @群不言 @影猫black @-凉城已无爱 最后感谢@我bilibilionly投了 官",
       "rank": 19,
-      "heat": "415万 播放",
-      "publishedAt": "2026-12-14T08:58:33.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "heat": "133万 播放",
+      "publishedAt": "2026-12-18T10:32:18.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "bilibili-rank-7a0de301d67f124f",
+      "id": "bilibili-rank-5b7f29b6432dbea0",
       "sourceId": "bilibili-rank",
-      "title": "穷人写爽文 VS 穷人写落魄",
-      "url": "https://www.bilibili.com/video/BV1MkmUzREtw",
+      "title": "我 要 打 响 指 了！",
+      "url": "https://www.bilibili.com/video/BV1uymUzWE3f",
       "channel": "趣事",
       "kind": "video",
-      "bvid": "BV1MkmUzREtw",
-      "image": "https://i2.hdslb.com/bfs/archive/107177313338a8e7158ea2a67a1776ec6d9c9093.jpg",
-      "author": "进击的金厂长",
-      "description": "长按点赞后，果然有好运BUFF加成～",
+      "bvid": "BV1uymUzWE3f",
+      "image": "https://i2.hdslb.com/bfs/archive/6c82aba9d822a3b7ab4d50a76ce9b36dbc8f36a9.jpg",
+      "author": "哈米伦的弄笛者",
+      "description": "绝对的强者 由此而生的孤独 接下来教会你爱为何物的将会是",
       "rank": 20,
-      "heat": "325万 播放",
-      "publishedAt": "2026-12-16T09:30:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "heat": "169万 播放",
+      "publishedAt": "2026-12-16T09:30:16.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-22ff71f06763b9a0",
@@ -2307,41 +2307,9 @@
       "author": "小睡Dormir",
       "description": "-",
       "rank": 21,
-      "heat": "151万 播放",
-      "publishedAt": "2026-12-16T09:13:49.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-62aa7339a6f0bd0f",
-      "sourceId": "bilibili-rank",
-      "title": "Roblox 可怕故事，霍布",
-      "url": "https://www.bilibili.com/video/BV1vmmmzaEtm",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV1vmmmzaEtm",
-      "image": "https://i1.hdslb.com/bfs/archive/c6cdd1f0679325dcf5b4ea32c2df1293ed8ccece.jpg",
-      "author": "鲤鱼Ace",
-      "description": "Roblox 可怕故事 [霍布]",
-      "rank": 22,
-      "heat": "116万 播放",
-      "publishedAt": "2026-12-16T10:05:14.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-59c8a1facd5332d3",
-      "sourceId": "bilibili-rank",
-      "title": "那些初中辍学的农村女生的路该往哪里走？【农村青年录】",
-      "url": "https://www.bilibili.com/video/BV14KmUzJE8v",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV14KmUzJE8v",
-      "image": "https://i0.hdslb.com/bfs/archive/f8eaec261e3400d8b035261b9c8084ba3d71d1ba.jpg",
-      "author": "这是个令人疑惑的星球",
-      "description": "在我的同学及发小里面，初中没上完且早婚早育的人不是个例。之前写过的家里做棺材的腾飞，也是初中没上完，如今孩子四岁了。前精神小伙松哥是初二辍学，如今孩子都八岁了。只是像欢晴这样原生家庭和婚姻都如此不幸的，确实是少见。同样都是初中没上完，同样都是早婚早育，但男生和女生的境遇是大不一样的。在我们那儿的乡镇初中，初中辍学的女生一般只有两种选择，要么很早就嫁人，要么直",
-      "rank": 23,
       "heat": "166万 播放",
-      "publishedAt": "2026-12-16T09:32:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "publishedAt": "2026-12-16T09:13:49.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-16846ef34363b908",
@@ -2354,10 +2322,26 @@
       "image": "https://i0.hdslb.com/bfs/archive/bd2a745a5134d521ac7ea637863a9ac916ff2170.jpg",
       "author": "鲁鲁修之梦",
       "description": "",
-      "rank": 24,
-      "heat": "149万 播放",
+      "rank": 22,
+      "heat": "153万 播放",
       "publishedAt": "2026-12-16T18:08:29.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-056d84c5e727b49f",
+      "sourceId": "bilibili-rank",
+      "title": "点击看我的回应。",
+      "url": "https://www.bilibili.com/video/BV1zYCXzkEX9",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1zYCXzkEX9",
+      "image": "https://i1.hdslb.com/bfs/archive/b6421d6dd978625f474b01448dc50422dab76295.jpg",
+      "author": "日食记",
+      "description": "",
+      "rank": 23,
+      "heat": "429万 播放",
+      "publishedAt": "2026-12-14T08:58:33.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-00d463a564ba02a0",
@@ -2370,58 +2354,10 @@
       "image": "https://i0.hdslb.com/bfs/archive/8c366c7e7566e5561b23acc91af4e577b08b2bbf.jpg",
       "author": "燕三嘤嘤嘤",
       "description": "本视频提及事件以及信息来源如下： 《国际观察丨议席未过半，内塔尼亚胡阵营前路难料》来自：新华网，2026-10-29 18:38:41发布 《国际观察丨从组阁到执政，艾森科特还有几道坎》来自：新华网，2026-12-07 20:32:21发布 《艾森科特就任以色列新一任总理》来自：新华网，2026-12-11 06:39:09发布 《“咆哮议会”场面传遍国际",
-      "rank": 25,
-      "heat": "151万 播放",
+      "rank": 24,
+      "heat": "160万 播放",
       "publishedAt": "2026-12-18T03:50:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-d710ee99f9ffadea",
-      "sourceId": "bilibili-rank",
-      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
-      "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV1tPmUzDEVi",
-      "image": "https://i0.hdslb.com/bfs/archive/a55b1fb86408345ec46398aef8d3b50d3ff8632c.jpg",
-      "author": "真誠最高",
-      "description": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提高质量！非常感谢各位支持！ 由ai制作，不",
-      "rank": 26,
-      "heat": "140万 播放",
-      "publishedAt": "2026-12-16T09:10:28.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-343c30d6d1a1c358",
-      "sourceId": "bilibili-rank",
-      "title": "完美的时间线",
-      "url": "https://www.bilibili.com/video/BV16nU3zME8q",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV16nU3zME8q",
-      "image": "https://i0.hdslb.com/bfs/archive/d0e95e0bb2ca95dc2312a9b4650944eae8e6e47e.jpg",
-      "author": "爱维Q",
-      "description": "翻拍自陈翔六点半 希望大家都能找到完美的时间线",
-      "rank": 27,
-      "heat": "148万 播放",
-      "publishedAt": "2026-12-16T02:08:26.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-efef5fe55143f753",
-      "sourceId": "bilibili-rank",
-      "title": "酒鬼女神OP｜但是纯手绘亿帧版 【bilibilionly同人扶持计划】",
-      "url": "https://www.bilibili.com/video/BV1kZUez3EQW",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV1kZUez3EQW",
-      "image": "https://i1.hdslb.com/bfs/archive/cbf606b832348082273ad3e8f2332a132aaadb2a.jpg",
-      "author": "蹦蹦是天才呐",
-      "description": "看到简介的小伙伴拜托在弹幕发“看到最后”万分感谢呀 （看到视频最后有惊喜哦～） 没有AI，只有一笔一画 如果大家喜欢蹦蹦这期视频 希望可以获得大家的三连 可以点个关注那我会开心的一个晚上睡不着的～ 特别感谢@莫雪璃1 灵感提供～以及制作帮助～ 视频部分灵感源于以下up～ @群不言 @影猫black @-凉城已无爱 最后感谢@我bilibilionly投了 官",
-      "rank": 28,
-      "heat": "114万 播放",
-      "publishedAt": "2026-12-18T10:32:18.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-62afbc6fb3441d43",
@@ -2434,26 +2370,26 @@
       "image": "https://i1.hdslb.com/bfs/archive/143bb88309803dfb54db67de063cf5458457a51c.jpg",
       "author": "伢伢gagako",
       "description": "2026快结束啦！一口气超级无敌大变装的年终总结也不会迟到～ 拍完家又炸了（。要两个硬币不过分吧！！！！ 【投币过1w，加更舞蹈！】 还有什么舞是2026年大家看过但主包漏掉的，在弹幕和评论打出来！！！ 一口气跳完2025年热门舞蹈：BV1SMmCBXEGx",
-      "rank": 29,
-      "heat": "524万 播放",
+      "rank": 25,
+      "heat": "555万 播放",
       "publishedAt": "2026-12-18T04:00:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "bilibili-rank-58917316550ecbd5",
+      "id": "bilibili-rank-59c8a1facd5332d3",
       "sourceId": "bilibili-rank",
-      "title": "⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】",
-      "url": "https://www.bilibili.com/video/BV1FLU8zsEkD",
+      "title": "那些初中辍学的农村女生的路该往哪里走？【农村青年录】",
+      "url": "https://www.bilibili.com/video/BV14KmUzJE8v",
       "channel": "趣事",
       "kind": "video",
-      "bvid": "BV1FLU8zsEkD",
-      "image": "https://i0.hdslb.com/bfs/archive/8315a02e1e44af017c4abf534076fbb8d0f346cb.jpg",
-      "author": "抽乐个大象",
-      "description": "中文原版 BV1bW411n7fY 英文填词 BV1Et411H79x 音乐基底 av18521530 感谢各位B站前辈大佬们的精彩创作！ 上一期重制的《bad guy 大忽悠》承蒙大家厚爱，索性这次就玩把更大的，咱也算是参与了一个多亿的项目了。 都说超级碗是美国春晚，那这回干脆中美合办，强强联合，给大家整一场真正的「超级春碗」！ 让世界听见铁岭的声音！ M",
-      "rank": 30,
-      "heat": "130万 播放",
-      "publishedAt": "2026-12-18T04:14:08.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "bvid": "BV14KmUzJE8v",
+      "image": "https://i0.hdslb.com/bfs/archive/f8eaec261e3400d8b035261b9c8084ba3d71d1ba.jpg",
+      "author": "这是个令人疑惑的星球",
+      "description": "在我的同学及发小里面，初中没上完且早婚早育的人不是个例。之前写过的家里做棺材的腾飞，也是初中没上完，如今孩子四岁了。前精神小伙松哥是初二辍学，如今孩子都八岁了。只是像欢晴这样原生家庭和婚姻都如此不幸的，确实是少见。同样都是初中没上完，同样都是早婚早育，但男生和女生的境遇是大不一样的。在我们那儿的乡镇初中，初中辍学的女生一般只有两种选择，要么很早就嫁人，要么直",
+      "rank": 26,
+      "heat": "171万 播放",
+      "publishedAt": "2026-12-16T09:32:00.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-58f8a56d76e523be",
@@ -2466,26 +2402,90 @@
       "image": "https://i0.hdslb.com/bfs/archive/85c30247a57f0e254be31003a2a07195eaf52960.jpg",
       "author": "粤知一二",
       "description": "当代驾遇上了五星上将！",
-      "rank": 31,
-      "heat": "259万 播放",
+      "rank": 27,
+      "heat": "275万 播放",
       "publishedAt": "2026-12-17T10:00:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "bilibili-rank-34ff919593a192d7",
+      "id": "bilibili-rank-7a0de301d67f124f",
       "sourceId": "bilibili-rank",
-      "title": "我高先生一尺身，先生高我一昆仑",
-      "url": "https://www.bilibili.com/video/BV1h8UTz1ENd",
+      "title": "穷人写爽文 VS 穷人写落魄",
+      "url": "https://www.bilibili.com/video/BV1MkmUzREtw",
       "channel": "趣事",
       "kind": "video",
-      "bvid": "BV1h8UTz1ENd",
-      "image": "https://i0.hdslb.com/bfs/archive/b2578fe8d4b4a4d5d91f225f695277761132c1fc.jpg",
-      "author": "李炮炮儿",
-      "description": "-",
+      "bvid": "BV1MkmUzREtw",
+      "image": "https://i2.hdslb.com/bfs/archive/107177313338a8e7158ea2a67a1776ec6d9c9093.jpg",
+      "author": "进击的金厂长",
+      "description": "长按点赞后，果然有好运BUFF加成～",
+      "rank": 28,
+      "heat": "338万 播放",
+      "publishedAt": "2026-12-16T09:30:00.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-07c0247bc0e99d2f",
+      "sourceId": "bilibili-rank",
+      "title": "我是不是要嫁给你啦！",
+      "url": "https://www.bilibili.com/video/BV1hGmoz7Ewa",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1hGmoz7Ewa",
+      "image": "https://i1.hdslb.com/bfs/archive/9e94206fe477152689272512bc18591fd8ee6f0f.jpg",
+      "author": "椰椰笔",
+      "description": "视频纯为爱发电，播放量全仰仗各位观众老爷点赞三连。 跟观众老爷求一波投币，一个硬币可以换20个积分。 投币越多，下周开始就越爆肝 本视频使用updream制作 updream平台链接： https://www.updream.cn updream邀请码:x66f2Jfap7 最后跟观众老爷求波关注 @我bilibilionly投了",
+      "rank": 29,
+      "heat": "193万 播放",
+      "publishedAt": "2026-12-17T09:31:05.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-1fef50c80cf236d8",
+      "sourceId": "bilibili-rank",
+      "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
+      "url": "https://www.bilibili.com/video/BV1SEUhz3ERy",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1SEUhz3ERy",
+      "image": "https://i1.hdslb.com/bfs/archive/00a0d97ab1ee7e94c9f819530872f0e7fb1274aa.jpg",
+      "author": "BuriedAlien",
+      "description": "",
+      "rank": 30,
+      "heat": "225万 播放",
+      "publishedAt": "2026-12-18T04:07:00.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-d710ee99f9ffadea",
+      "sourceId": "bilibili-rank",
+      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1tPmUzDEVi",
+      "image": "https://i0.hdslb.com/bfs/archive/a55b1fb86408345ec46398aef8d3b50d3ff8632c.jpg",
+      "author": "真誠最高",
+      "description": "视频内容仅供娱乐，不代表对任何AI产品的商业评价或技术评测。角色形象参考来自b站up： @ZipZipPipe @这个刀子真甜 updream是自己根据updream出的形象设计的 1214更新了，你用了吗？ 视频模型：seedance2.5 AI开支相当大，在此请求各位投币支持！您投的每个币都会变成算力积分，帮助提高质量！非常感谢各位支持！ 由ai制作，不",
+      "rank": 31,
+      "heat": "143万 播放",
+      "publishedAt": "2026-12-16T09:10:28.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-cd0d48219adf67ef",
+      "sourceId": "bilibili-rank",
+      "title": "⚡对 对 子 战 神 2026⚡",
+      "url": "https://www.bilibili.com/video/BV1K8mSzXEfy",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1K8mSzXEfy",
+      "image": "https://i2.hdslb.com/bfs/archive/55998bdabbd052a0e682134dae8f9a8fa07f35c3.jpg",
+      "author": "洛温阿特金森",
+      "description": "BGM：UwU Funk 本稿件中出现的部分“玩梗”内容对话，仅为创作层面的娱乐化表达。此类表述可能存在不当性，并非作者所提倡的价值观。该类内容仅用于塑造视频中所需的矛盾冲突，服务于创作效果，不建议任何人模仿，更不可在现实生活、社交场景中使用。请各位理性看待内容。",
       "rank": 32,
-      "heat": "203万 播放",
-      "publishedAt": "2026-12-15T09:17:46.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "heat": "187万 播放",
+      "publishedAt": "2026-12-17T02:00:00.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-9adad83aa4ff9caf",
@@ -2501,103 +2501,71 @@
       "rank": 33,
       "heat": "377万 播放",
       "publishedAt": "2026-12-18T02:00:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "bilibili-rank-07c0247bc0e99d2f",
+      "id": "bilibili-rank-62aa7339a6f0bd0f",
       "sourceId": "bilibili-rank",
-      "title": "我是不是要嫁给你啦！",
-      "url": "https://www.bilibili.com/video/BV1hGmoz7Ewa",
+      "title": "Roblox 可怕故事，霍布",
+      "url": "https://www.bilibili.com/video/BV1vmmmzaEtm",
       "channel": "趣事",
       "kind": "video",
-      "bvid": "BV1hGmoz7Ewa",
-      "image": "https://i1.hdslb.com/bfs/archive/9e94206fe477152689272512bc18591fd8ee6f0f.jpg",
-      "author": "椰椰笔",
-      "description": "视频纯为爱发电，播放量全仰仗各位观众老爷点赞三连。 跟观众老爷求一波投币，一个硬币可以换20个积分。 投币越多，下周开始就越爆肝 本视频使用updream制作 updream平台链接： https://www.updream.cn updream邀请码:x66f2Jfap7 最后跟观众老爷求波关注 @我bilibilionly投了",
+      "bvid": "BV1vmmmzaEtm",
+      "image": "https://i1.hdslb.com/bfs/archive/c6cdd1f0679325dcf5b4ea32c2df1293ed8ccece.jpg",
+      "author": "鲤鱼Ace",
+      "description": "Roblox 可怕故事 [霍布]",
       "rank": 34,
-      "heat": "182万 播放",
-      "publishedAt": "2026-12-17T09:31:05.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "heat": "122万 播放",
+      "publishedAt": "2026-12-16T10:05:14.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "bilibili-rank-f4620597092497c7",
+      "id": "bilibili-rank-bd4bb24499564c3f",
       "sourceId": "bilibili-rank",
-      "title": "须鲸：独属此生此世的奇观",
-      "url": "https://www.bilibili.com/video/BV16VUTz4E5g",
+      "title": "高三第一次数学满分！！！",
+      "url": "https://www.bilibili.com/video/BV1tpmfzEEvK",
       "channel": "趣事",
       "kind": "video",
-      "bvid": "BV16VUTz4E5g",
-      "image": "https://i2.hdslb.com/bfs/archive/3de960565253de53503a9b362a284b6baf9613a7.jpg",
-      "author": "芳斯塔芙",
-      "description": "地球上有史以来最大的动物是怎样炼成的？一切都要从数千万年前，世界逐渐坠向冰窟的那刻说起……",
+      "bvid": "BV1tpmfzEEvK",
+      "image": "https://i1.hdslb.com/bfs/archive/49f68ce4677fa5b124b961011999b7579bf08e9d.jpg",
+      "author": "南叙-_",
+      "description": "-",
       "rank": 35,
-      "heat": "179万 播放",
-      "publishedAt": "2026-12-16T09:10:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "heat": "92.2万 播放",
+      "publishedAt": "2026-12-17T11:23:39.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "bilibili-rank-cd0d48219adf67ef",
+      "id": "bilibili-rank-e6b1a29cbf87ba11",
       "sourceId": "bilibili-rank",
-      "title": "⚡对 对 子 战 神 2026⚡",
-      "url": "https://www.bilibili.com/video/BV1K8mSzXEfy",
+      "title": "50岁，资助50个孩子",
+      "url": "https://www.bilibili.com/video/BV1VXUYzdExx",
       "channel": "趣事",
       "kind": "video",
-      "bvid": "BV1K8mSzXEfy",
-      "image": "https://i2.hdslb.com/bfs/archive/55998bdabbd052a0e682134dae8f9a8fa07f35c3.jpg",
-      "author": "洛温阿特金森",
-      "description": "BGM：UwU Funk 本稿件中出现的部分“玩梗”内容对话，仅为创作层面的娱乐化表达。此类表述可能存在不当性，并非作者所提倡的价值观。该类内容仅用于塑造视频中所需的矛盾冲突，服务于创作效果，不建议任何人模仿，更不可在现实生活、社交场景中使用。请各位理性看待内容。",
+      "bvid": "BV1VXUYzdExx",
+      "image": "https://i2.hdslb.com/bfs/archive/0585cd75f424ca15ac22357f847708c3529f7b1b.jpg",
+      "author": "彝人烟火",
+      "description": "-",
       "rank": 36,
-      "heat": "176万 播放",
-      "publishedAt": "2026-12-17T02:00:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "heat": "55.6万 播放",
+      "publishedAt": "2026-12-18T12:40:24.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "bilibili-rank-cb141815e5d129d5",
+      "id": "bilibili-rank-b057f9a42d7e5939",
       "sourceId": "bilibili-rank",
-      "title": "K:吼辣~我要炸了| Au:？！刚刚炸了啥！？我再睡会",
-      "url": "https://www.bilibili.com/video/BV1yfUwznEG2",
+      "title": "当我又冷又饿在四川内江吃什么？",
+      "url": "https://www.bilibili.com/video/BV12xmmz2E2y",
       "channel": "趣事",
       "kind": "video",
-      "bvid": "BV1yfUwznEG2",
-      "image": "https://i1.hdslb.com/bfs/archive/e4765161eb91b91824e0efe9e5634d10df5fd97e.jpg",
-      "author": "奶喵大王饿了",
-      "description": "金属活动性顺序表讲解✨ 钾钙钠镁铝锌铁锡铅氢铜汞银铂金 活泼金属容易反应，越往后化学性质越稳定 前面的金属可以置换出后面金属，也是置换反应考点，高中化学必掌握！",
+      "bvid": "BV12xmmz2E2y",
+      "image": "https://i2.hdslb.com/bfs/archive/53ce189a5f806a47c450e2d37a2bb29801e6533f.jpg",
+      "author": "Morgan猫哥",
+      "description": "-",
       "rank": 37,
-      "heat": "282万 播放",
-      "publishedAt": "2026-12-15T03:35:41.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-0f166227ae1dbe38",
-      "sourceId": "bilibili-rank",
-      "title": "“愿我的仁慈胜过怒火”",
-      "url": "https://www.bilibili.com/video/BV15DmfzFE1D",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV15DmfzFE1D",
-      "image": "https://i1.hdslb.com/bfs/archive/e730a73403ccbae1a9d0888d4cae81baeb5d7461.jpg",
-      "author": "我爱吃派大星",
-      "description": "“愿我的仁慈胜过怒火”",
-      "rank": 38,
-      "heat": "223万 播放",
-      "publishedAt": "2026-12-15T00:20:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
-    },
-    {
-      "id": "bilibili-rank-1fef50c80cf236d8",
-      "sourceId": "bilibili-rank",
-      "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
-      "url": "https://www.bilibili.com/video/BV1SEUhz3ERy",
-      "channel": "趣事",
-      "kind": "video",
-      "bvid": "BV1SEUhz3ERy",
-      "image": "https://i1.hdslb.com/bfs/archive/00a0d97ab1ee7e94c9f819530872f0e7fb1274aa.jpg",
-      "author": "BuriedAlien",
-      "description": "",
-      "rank": 39,
-      "heat": "198万 播放",
-      "publishedAt": "2026-12-18T04:07:00.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "heat": "278万 播放",
+      "publishedAt": "2026-12-16T11:13:37.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
       "id": "bilibili-rank-27d9d1603331e309",
@@ -2610,42 +2578,96 @@
       "image": "https://i0.hdslb.com/bfs/archive/3f24967f08f4f6ec40541163deaf024ad8b271c5.jpg",
       "author": "-桥海鱼-",
       "description": "喂，不要让我太兴奋了",
-      "rank": 40,
-      "heat": "146万 播放",
+      "rank": 38,
+      "heat": "153万 播放",
       "publishedAt": "2026-12-17T07:29:43.000Z",
-      "fetchedAt": "2026-12-19T13:04:18.443Z"
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
     },
     {
-      "id": "weibo-hot-1a0bad946de3aad9",
+      "id": "bilibili-rank-ef635b76bd1d8466",
+      "sourceId": "bilibili-rank",
+      "title": "【绯红回响1-29集】时长近2小时！一次性看过瘾！女特工持枪修仙！ 【up动画】",
+      "url": "https://www.bilibili.com/video/BV1RHmdzHEoy",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1RHmdzHEoy",
+      "image": "https://i2.hdslb.com/bfs/archive/2e809be5a6303a6862a0ef8bd0346cbff47ff444.jpg",
+      "author": "赤鸢与白狐",
+      "description": "持枪修仙，一言不合就物理超度",
+      "rank": 39,
+      "heat": "104万 播放",
+      "publishedAt": "2026-12-17T03:36:05.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "bilibili-rank-1494b627cb29f293",
+      "sourceId": "bilibili-rank",
+      "title": "抽完女皇还剩这么多原石，本来这些都是抽法尔伽的",
+      "url": "https://www.bilibili.com/video/BV1wvmmzrEKR",
+      "channel": "趣事",
+      "kind": "video",
+      "bvid": "BV1wvmmzrEKR",
+      "image": "https://i1.hdslb.com/bfs/archive/1f25fbea25552f7acd31b7b39cd4bddeeb191578.jpg",
+      "author": "磊哥游戏",
+      "description": "抽完女皇还剩这么多原石，本来这些都是抽法尔伽的",
+      "rank": 40,
+      "heat": "149万 播放",
+      "publishedAt": "2026-12-17T01:00:00.000Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z"
+    },
+    {
+      "id": "weibo-hot-98bedd8371f530df",
       "sourceId": "weibo-hot",
-      "title": "警方通报西安赛格商场坠亡事件",
-      "url": "https://s.weibo.com/weibo?q=%E8%AD%A6%E6%96%B9%E9%80%9A%E6%8A%A5%E8%A5%BF%E5%AE%89%E8%B5%9B%E6%A0%BC%E5%95%86%E5%9C%BA%E5%9D%A0%E4%BA%A1%E4%BA%8B%E4%BB%B6",
+      "title": "白小纯输了",
+      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E8%BE%93%E4%BA%86",
       "rank": 1,
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "weibo-hot-4e35fd0bb6095e2c",
+      "id": "weibo-hot-86362f0083797fea",
       "sourceId": "weibo-hot",
-      "title": "孩子偷拿12700元买手机家长退费遭拒",
-      "url": "https://s.weibo.com/weibo?q=%E5%AD%A9%E5%AD%90%E5%81%B7%E6%8B%BF12700%E5%85%83%E4%B9%B0%E6%89%8B%E6%9C%BA%E5%AE%B6%E9%95%BF%E9%80%80%E8%B4%B9%E9%81%AD%E6%8B%92",
+      "title": "好声音学员伍佳丽离世",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%BD%E5%A3%B0%E9%9F%B3%E5%AD%A6%E5%91%98%E4%BC%8D%E4%BD%B3%E4%B8%BD%E7%A6%BB%E4%B8%96",
       "rank": 2,
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "weibo-hot-1fed10afd1aa370e",
+      "id": "weibo-hot-1d09a263045ccec3",
       "sourceId": "weibo-hot",
-      "title": "交出重农爱农强农优异答卷",
-      "url": "https://s.weibo.com/weibo?q=%E4%BA%A4%E5%87%BA%E9%87%8D%E5%86%9C%E7%88%B1%E5%86%9C%E5%BC%BA%E5%86%9C%E4%BC%98%E5%BC%82%E7%AD%94%E5%8D%B7",
+      "title": "中央农村工作会议三大信号",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E4%B8%89%E5%A4%A7%E4%BF%A1%E5%8F%B7",
       "rank": 3,
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-67b52973630532ec",
+      "sourceId": "weibo-hot",
+      "title": "日本上空出现大量乌鸦宛如末日景象",
+      "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1",
+      "rank": 4,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-cfbfbd101c63ef22",
+      "sourceId": "weibo-hot",
+      "title": "兰香如故一晚拿了8个奖",
+      "url": "https://s.weibo.com/weibo?q=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%E4%B8%80%E6%99%9A%E6%8B%BF%E4%BA%868%E4%B8%AA%E5%A5%96",
+      "rank": 5,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -2653,10 +2675,109 @@
       "sourceId": "weibo-hot",
       "title": "唐艺昕瘦成这样了礼服还勒",
       "url": "https://s.weibo.com/weibo?q=%E5%94%90%E8%89%BA%E6%98%95%E7%98%A6%E6%88%90%E8%BF%99%E6%A0%B7%E4%BA%86%E7%A4%BC%E6%9C%8D%E8%BF%98%E5%8B%92",
-      "rank": 4,
+      "rank": 6,
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-2f49f2d9440184c8",
+      "sourceId": "weibo-hot",
+      "title": "HBD全球首席品牌代言人虞书欣",
+      "url": "https://s.weibo.com/weibo?q=HBD%E5%85%A8%E7%90%83%E9%A6%96%E5%B8%AD%E5%93%81%E7%89%8C%E4%BB%A3%E8%A8%80%E4%BA%BA%E8%99%9E%E4%B9%A6%E6%AC%A3",
+      "rank": 7,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-fa731b569b62795f",
+      "sourceId": "weibo-hot",
+      "title": "特朗普称中国台湾让台当局气急败坏",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F",
+      "rank": 8,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-e55a8fd2559ac3c5",
+      "sourceId": "weibo-hot",
+      "title": "笔记本电脑价格涨疯了商家愁死了",
+      "url": "https://s.weibo.com/weibo?q=%E7%AC%94%E8%AE%B0%E6%9C%AC%E7%94%B5%E8%84%91%E4%BB%B7%E6%A0%BC%E6%B6%A8%E7%96%AF%E4%BA%86%E5%95%86%E5%AE%B6%E6%84%81%E6%AD%BB%E4%BA%86",
+      "rank": 9,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-1f44fe5afd3c0615",
+      "sourceId": "weibo-hot",
+      "title": "金鹅荣誉没有尚公主",
+      "url": "https://s.weibo.com/weibo?q=%E9%87%91%E9%B9%85%E8%8D%A3%E8%AA%89%E6%B2%A1%E6%9C%89%E5%B0%9A%E5%85%AC%E4%B8%BB",
+      "rank": 10,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-aa4ff590b0d44deb",
+      "sourceId": "weibo-hot",
+      "title": "章莹颖男友讲述遗体搜寻受阻原因",
+      "url": "https://s.weibo.com/weibo?q=%E7%AB%A0%E8%8E%B9%E9%A2%96%E7%94%B7%E5%8F%8B%E8%AE%B2%E8%BF%B0%E9%81%97%E4%BD%93%E6%90%9C%E5%AF%BB%E5%8F%97%E9%98%BB%E5%8E%9F%E5%9B%A0",
+      "rank": 11,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-61781a1cfb367a5e",
+      "sourceId": "weibo-hot",
+      "title": "领域说和青稚单挑被打到手抖",
+      "url": "https://s.weibo.com/weibo?q=%E9%A2%86%E5%9F%9F%E8%AF%B4%E5%92%8C%E9%9D%92%E7%A8%9A%E5%8D%95%E6%8C%91%E8%A2%AB%E6%89%93%E5%88%B0%E6%89%8B%E6%8A%96",
+      "rank": 12,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-e230b5016f853e8c",
+      "sourceId": "weibo-hot",
+      "title": "白小纯直播",
+      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E7%9B%B4%E6%92%AD",
+      "rank": 13,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-e0621eaa8fd2bc2e",
+      "sourceId": "weibo-hot",
+      "title": "玛莎拉蒂跌破35万元",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%9B%E8%8E%8E%E6%8B%89%E8%92%82%E8%B7%8C%E7%A0%B435%E4%B8%87%E5%85%83",
+      "rank": 14,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false
+    },
+    {
+      "id": "weibo-hot-97d3d952f7ce6d56",
+      "sourceId": "weibo-hot",
+      "title": "檀健次卢昱晓雪中共舞",
+      "url": "https://s.weibo.com/weibo?q=%E6%AA%80%E5%81%A5%E6%AC%A1%E5%8D%A2%E6%98%B1%E6%99%93%E9%9B%AA%E4%B8%AD%E5%85%B1%E8%88%9E",
+      "rank": 15,
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
@@ -2664,176 +2785,69 @@
       "sourceId": "weibo-hot",
       "title": "奶奶床上铺了32层床单",
       "url": "https://s.weibo.com/weibo?q=%E5%A5%B6%E5%A5%B6%E5%BA%8A%E4%B8%8A%E9%93%BA%E4%BA%8632%E5%B1%82%E5%BA%8A%E5%8D%95",
-      "rank": 5,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-fb5efe6a9716c3ad",
-      "sourceId": "weibo-hot",
-      "title": "青稚直播规定",
-      "url": "https://s.weibo.com/weibo?q=%E9%9D%92%E7%A8%9A%E7%9B%B4%E6%92%AD%E8%A7%84%E5%AE%9A",
-      "rank": 6,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-1c5f66bfdfaf892a",
-      "sourceId": "weibo-hot",
-      "title": "微博文化交流之夜颁奖",
-      "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E4%B9%8B%E5%A4%9C%E9%A2%81%E5%A5%96",
-      "rank": 7,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-f4205d69f66b9adb",
-      "sourceId": "weibo-hot",
-      "title": "考研英语二",
-      "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%BA%8C",
-      "rank": 8,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-39399a6787a62e5f",
-      "sourceId": "weibo-hot",
-      "title": "PEL刺激杯单挑王8强",
-      "url": "https://s.weibo.com/weibo?q=PEL%E5%88%BA%E6%BF%80%E6%9D%AF%E5%8D%95%E6%8C%91%E7%8E%8B8%E5%BC%BA",
-      "rank": 9,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-5763e21a07178fd0",
-      "sourceId": "weibo-hot",
-      "title": "原来通勤真的会把人耗光",
-      "url": "https://s.weibo.com/weibo?q=%E5%8E%9F%E6%9D%A5%E9%80%9A%E5%8B%A4%E7%9C%9F%E7%9A%84%E4%BC%9A%E6%8A%8A%E4%BA%BA%E8%80%97%E5%85%89",
-      "rank": 10,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-e65782eee6c4dd1e",
-      "sourceId": "weibo-hot",
-      "title": "新聊斋陆判睁眼太聊斋了",
-      "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E8%81%8A%E6%96%8B%E9%99%86%E5%88%A4%E7%9D%81%E7%9C%BC%E5%A4%AA%E8%81%8A%E6%96%8B%E4%BA%86",
-      "rank": 11,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-9bab14d52f157d1a",
-      "sourceId": "weibo-hot",
-      "title": "白小纯下去吧不打了",
-      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E5%B0%8F%E7%BA%AF%E4%B8%8B%E5%8E%BB%E5%90%A7%E4%B8%8D%E6%89%93%E4%BA%86",
-      "rank": 12,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-b4377fc983c32f57",
-      "sourceId": "weibo-hot",
-      "title": "王楚然丞磊否认恋情",
-      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%9E%E7%A3%8A%E5%90%A6%E8%AE%A4%E6%81%8B%E6%83%85",
-      "rank": 13,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-2c109c05e5d90865",
-      "sourceId": "weibo-hot",
-      "title": "导师 别让你粉丝骂我",
-      "url": "https://s.weibo.com/weibo?q=%E5%AF%BC%E5%B8%88+%E5%88%AB%E8%AE%A9%E4%BD%A0%E7%B2%89%E4%B8%9D%E9%AA%82%E6%88%91",
-      "rank": 14,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-aa3356bd5d00320a",
-      "sourceId": "weibo-hot",
-      "title": "男子签1321万补偿协议反获刑",
-      "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%AD%90%E7%AD%BE1321%E4%B8%87%E8%A1%A5%E5%81%BF%E5%8D%8F%E8%AE%AE%E5%8F%8D%E8%8E%B7%E5%88%91",
-      "rank": 15,
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false
-    },
-    {
-      "id": "weibo-hot-2fedcc87f022f9ef",
-      "sourceId": "weibo-hot",
-      "title": "考研英语一",
-      "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94%E8%8B%B1%E8%AF%AD%E4%B8%80",
       "rank": 16,
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "weibo-hot-82ce603e2ade72fc",
+      "id": "weibo-hot-c58ccb28f47773f8",
       "sourceId": "weibo-hot",
-      "title": "刘宪华发微博全是拼音",
-      "url": "https://s.weibo.com/weibo?q=%E5%88%98%E5%AE%AA%E5%8D%8E%E5%8F%91%E5%BE%AE%E5%8D%9A%E5%85%A8%E6%98%AF%E6%8B%BC%E9%9F%B3",
+      "title": "花花输给青稚的原因",
+      "url": "https://s.weibo.com/weibo?q=%E8%8A%B1%E8%8A%B1%E8%BE%93%E7%BB%99%E9%9D%92%E7%A8%9A%E7%9A%84%E5%8E%9F%E5%9B%A0",
       "rank": 17,
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "weibo-hot-f3627d93d10c56d1",
+      "id": "weibo-hot-8703525ce89101cd",
       "sourceId": "weibo-hot",
-      "title": "法医刘良称近一年来处于抑郁状态",
-      "url": "https://s.weibo.com/weibo?q=%E6%B3%95%E5%8C%BB%E5%88%98%E8%89%AF%E7%A7%B0%E8%BF%91%E4%B8%80%E5%B9%B4%E6%9D%A5%E5%A4%84%E4%BA%8E%E6%8A%91%E9%83%81%E7%8A%B6%E6%80%81",
+      "title": "白鹿陈哲远朝玉阶横店下雪玄学",
+      "url": "https://s.weibo.com/weibo?q=%E7%99%BD%E9%B9%BF%E9%99%88%E5%93%B2%E8%BF%9C%E6%9C%9D%E7%8E%89%E9%98%B6%E6%A8%AA%E5%BA%97%E4%B8%8B%E9%9B%AA%E7%8E%84%E5%AD%A6",
       "rank": 18,
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "weibo-hot-609a1d6c34847d78",
+      "id": "weibo-hot-e0951e9886733e9d",
       "sourceId": "weibo-hot",
-      "title": "特朗普涉华最新表态",
-      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8D%8E%E6%9C%80%E6%96%B0%E8%A1%A8%E6%80%81",
+      "title": "特朗普说不卖给中国芯片相当荒唐",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E4%B8%8D%E5%8D%96%E7%BB%99%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E7%9B%B8%E5%BD%93%E8%8D%92%E5%94%90",
       "rank": 19,
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
     },
     {
-      "id": "weibo-hot-d72e7aa9ddb12ef8",
+      "id": "weibo-hot-884354754373dc87",
       "sourceId": "weibo-hot",
-      "title": "格力高管直播上演神级救场",
-      "url": "https://s.weibo.com/weibo?q=%E6%A0%BC%E5%8A%9B%E9%AB%98%E7%AE%A1%E7%9B%B4%E6%92%AD%E4%B8%8A%E6%BC%94%E7%A5%9E%E7%BA%A7%E6%95%91%E5%9C%BA",
+      "title": "骄阳似我",
+      "url": "https://s.weibo.com/weibo?q=%E9%AA%84%E9%98%B3%E4%BC%BC%E6%88%91",
       "rank": 20,
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false
+    },
+    {
+      "id": "tieba-hot-30bb4dcc5435dc13",
+      "sourceId": "tieba-hot",
+      "title": "抗吧点评LPL纪录片",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376286&topic_name=%E6%8A%97%E5%90%A7%E7%82%B9%E8%AF%84LPL%E7%BA%AA%E5%BD%95%E7%89%87",
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false,
+      "rank": 1,
+      "description": "2026全球总决赛LPL纪录片《风起今朝》播出，吧友来评价。",
+      "image": "https://tiebapic.baidu.com/forum/pic/item/4e4a20a4462309f782857c18340e0cf3d6cad6d6.jpg?tbpicau=2026-12-31-05_ef060feb8800a64426b48a6df32a9c7e",
+      "heat": "2,739,960 讨论"
     },
     {
       "id": "tieba-hot-162379b552680fff",
@@ -2842,12 +2856,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375153&topic_name=%E4%B8%80%E5%A4%A9%E4%B8%89%E9%A1%BF%E7%83%AD%E9%A5%AD%E6%8A%8A%E5%BE%B7%E5%9B%BD%E5%A5%B3%E5%8F%8B%E9%80%BC%E7%96%AF",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 1,
+      "rank": 2,
       "description": "一位德国女孩吐槽中国男友坚持一天三顿必须吃热饭，把时间都花在做饭上太浪费了。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/77c6a7efce1b9d16926e766bb5deb48f8c54640b.jpg?tbpicau=2026-12-30-05_bb1be101924dc9b6b738dbf506a3bbd2",
-      "heat": "1,705,110 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/77c6a7efce1b9d16926e766bb5deb48f8c54640b.jpg?tbpicau=2026-12-31-05_5206769917f0e58c3b2f895c5100dc01",
+      "heat": "2,325,568 讨论"
     },
     {
       "id": "tieba-hot-114739d3d8d980fb",
@@ -2856,12 +2870,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375223&topic_name=%E5%90%A7%E5%8F%8B%E6%95%B4%E6%B4%BB%E5%A4%8D%E8%81%945%E5%BA%B7%E4%B9%8B%E7%8E%8B%E6%9C%9D",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 2,
+      "rank": 3,
       "description": "吧友整活还原《复仇者联盟5：康之王朝》：灭霸救场、旺达团圆、蝙蝠侠与假面骑士等乱入。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/10dfa9ec8a13632764332839d78fa0ec09fac7da.jpg?tbpicau=2026-12-30-05_f056ba2cf6b747b011e3df6f85905add",
-      "heat": "1,646,707 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/10dfa9ec8a13632764332839d78fa0ec09fac7da.jpg?tbpicau=2026-12-31-05_5a652e4481f37e92174d9e51a73d09b2",
+      "heat": "1,967,084 讨论"
     },
     {
       "id": "tieba-hot-b3e7a55dedf5e5ea",
@@ -2870,12 +2884,26 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375160&topic_name=AI%E7%84%A6%E8%99%91%E7%9A%84%E8%A7%A3%E8%8D%AF%E6%98%AF%E7%9D%A1%E5%A4%A7%E8%A7%89",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 3,
+      "rank": 4,
       "description": "网友提出”大睡理论“应对AI焦虑：“AI负责卷，人负责睡”，既然AI迭代速度远超人类学习速度，不如优先保证睡眠和身体健康。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/00e93901213fb80e21df8add70d12f2eb93894aa.jpg?tbpicau=2026-12-30-05_18bf1c59d85d2b1efcc994a78d87e2a2",
-      "heat": "1,340,836 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/00e93901213fb80e21df8add70d12f2eb93894aa.jpg?tbpicau=2026-12-31-05_9d62e508cd3d1b941baa8b243ad72992",
+      "heat": "1,830,141 讨论"
+    },
+    {
+      "id": "tieba-hot-3d14e68c6936f0e6",
+      "sourceId": "tieba-hot",
+      "title": "IG新阵容什么实力",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376282&topic_name=IG%E6%96%B0%E9%98%B5%E5%AE%B9%E4%BB%80%E4%B9%88%E5%AE%9E%E5%8A%9B",
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false,
+      "rank": 5,
+      "description": "IG新赛季主力阵容确定为：TheShy/Zika、Wei、Rookie、Elk、Meiko，再加上BigWei执教，大家觉得IG明年能走多远？",
+      "image": "https://tiebapic.baidu.com/forum/pic/item/b58f8c5494eef01f5669cecfa6fe9925bc317dbf.jpg?tbpicau=2026-12-31-05_ce2704cfe347a3c199da53b483655152",
+      "heat": "1,803,126 讨论"
     },
     {
       "id": "tieba-hot-52b6e4c8f179aa98",
@@ -2884,12 +2912,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375131&topic_name=2027%E8%80%83%E7%A0%94%E5%8A%A0%E6%B2%B9",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 4,
+      "rank": 6,
       "description": "2027年全国硕士研究生招生考试初试今日举行，祝你一战成“硕”。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/9f2f070828381f3017ea6ea3ef014c086f06f0ce.jpg?tbpicau=2026-12-30-05_547161d3141d9808f6c95d3ec038f468",
-      "heat": "1,168,560 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/9f2f070828381f3017ea6ea3ef014c086f06f0ce.jpg?tbpicau=2026-12-31-05_1751e16c5982d0f180445cdc85257f84",
+      "heat": "1,525,700 讨论"
     },
     {
       "id": "tieba-hot-a99bc56778cac9b5",
@@ -2898,12 +2926,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375161&topic_name=IG%E5%AE%98%E5%AE%A3ELK%E5%8A%A0%E5%85%A5",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 5,
+      "rank": 7,
       "description": "iG官宣：前WBG下路Elk正式加盟，随队征战新赛季。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/962bd40735fae6cdb982456b49b30f2442a70f82.jpg?tbpicau=2026-12-30-05_17f7ed81d2b3489c0b899d4be5d39c34",
-      "heat": "1,137,500 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/962bd40735fae6cdb982456b49b30f2442a70f82.jpg?tbpicau=2026-12-31-05_1a4d9be05fe1350b5f07bf83290fe4f6",
+      "heat": "1,361,640 讨论"
     },
     {
       "id": "tieba-hot-3739a655bddc1343",
@@ -2912,12 +2940,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375138&topic_name=%E5%8D%9A%E4%B8%BB%E4%B8%BE%E6%8A%A5%E8%B4%A7%E8%BD%A6%E8%BF%9D%E8%A7%84%E5%8F%8D%E8%A2%AB%E4%BA%A4%E8%AD%A6%E8%B4%A8%E9%97%AE",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 6,
+      "rank": 8,
       "description": "博主举报货车闯红灯、遮号牌，却被交警质问“你以为你这样很正义吗”，当地回应：已对当事交警启动内部调查。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/cdbf6c81800a19d832b8690f75fa828ba61e4605.jpg?tbpicau=2026-12-30-05_99bc4f06e85da192d61c3100b2c27f97",
-      "heat": "837,500 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/cdbf6c81800a19d832b8690f75fa828ba61e4605.jpg?tbpicau=2026-12-31-05_bf51ba23bce981ddb097cdc9c746b2df",
+      "heat": "1,308,217 讨论"
     },
     {
       "id": "tieba-hot-54dc39b305d85956",
@@ -2926,12 +2954,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375152&topic_name=%E5%A4%8D%E8%81%945%E6%8F%90%E5%89%8D%E4%B8%8A%E6%98%A0%E9%80%A0%E5%8A%BF%E5%8F%98%E5%9F%8B%E9%9B%B7",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 7,
+      "rank": 9,
       "description": "《复仇者联盟5》在中国内地抢先上映，口碑率先崩塌。曾经借中国市场为全球造势的策略，变成了提前暴露短板的“埋雷”操作。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/e4dde71190ef76c6cbd01721db16fdfaaf5167be.jpg?tbpicau=2026-12-30-05_e949196ba5b619b43f12de7836f7d32c",
-      "heat": "819,024 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/e4dde71190ef76c6cbd01721db16fdfaaf5167be.jpg?tbpicau=2026-12-31-05_004bba83eb63abc4aef5e448e56d4fe0",
+      "heat": "1,290,718 讨论"
     },
     {
       "id": "tieba-hot-933ffaf7fcb14551",
@@ -2940,12 +2968,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375112&topic_name=%E8%A2%AB%E6%B3%BC%E5%92%96%E5%95%A1%E5%BA%97%E5%91%98%E5%B7%B2%E8%8E%B7%E7%BB%8F%E6%B5%8E%E8%A1%A5%E5%81%BF",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 8,
+      "rank": 10,
       "description": "西南交大女生向库迪店员泼咖啡，涉事女生最终在校方沟通下向店员道歉并赔偿。涉事门店店长最新回应称，事发后库迪方面已对相关员工给予了经济补偿。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/d4628535e5dde711fc60a1fce1efce1b9d16610e.jpg?tbpicau=2026-12-30-05_d577e1a9a63ff05a663e8775b851149e",
-      "heat": "784,277 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/d4628535e5dde711fc60a1fce1efce1b9d16610e.jpg?tbpicau=2026-12-31-05_fa105591980e7b5fbea2c9cd98beffd9",
+      "heat": "1,225,098 讨论"
     },
     {
       "id": "tieba-hot-be5a5f1ae40108d6",
@@ -2954,12 +2982,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375118&topic_name=%E5%8D%B0%E5%BA%A6%E5%A5%B3%E6%BC%94%E5%91%98%E6%97%85%E8%A1%8C15%E5%A4%A9%E7%8C%9B%E5%A4%B8%E4%B8%AD%E5%9B%BD",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 9,
+      "rank": 11,
       "description": "印度女演员分享15天中国旅行所见所感：凌晨1点还有女孩在街上骑自行车，公共治安好、基建强、民众素质高，印度与之相比差距实在太大。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/f11f3a292df5e0fee2bc6b0b1a6034a85edf7210.jpg?tbpicau=2026-12-30-05_0ea9208b9d6d345f7a7a9c6b8a7c8d1c",
-      "heat": "561,264 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/f11f3a292df5e0fee2bc6b0b1a6034a85edf7210.jpg?tbpicau=2026-12-31-05_f9d227f80868c0315156f7880d945ba8",
+      "heat": "1,188,880 讨论"
     },
     {
       "id": "tieba-hot-54ffaa4c21335b28",
@@ -2968,12 +2996,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375109&topic_name=Xiaohu%E7%BB%AD%E7%BA%A6WBG",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 10,
+      "rank": 12,
       "description": "WBG英雄联盟分部宣布与中单选手Xiaohu成功续约，他将开启在队伍的第五年征程。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/37d12f2eb9389b5028020258c335e5dde7116e3f.jpg?tbpicau=2026-12-30-05_237ec80794bb3fc2d140dbd03ae800cd",
-      "heat": "490,287 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/37d12f2eb9389b5028020258c335e5dde7116e3f.jpg?tbpicau=2026-12-31-05_a0b9314dadb87bc70d49eaa350e8a460",
+      "heat": "1,093,754 讨论"
     },
     {
       "id": "tieba-hot-40c8879e7ce167c1",
@@ -2982,12 +3010,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375108&topic_name=%E7%94%B7%E5%AD%90%E4%BD%8F%E7%94%B5%E7%AB%9E%E9%85%92%E5%BA%97%E5%81%B7%E5%86%85%E5%AD%98%E6%9D%A1%E8%A2%AB%E6%8B%98",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 11,
+      "rank": 13,
       "description": "男子多次入住电竞酒店，每次拆一根内存条，不影响电脑正常开机，直到后台发出异常预警，酒店才发现44台电脑内存条已被盗，图吧老哥调侃其“窃拉丁”。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/8c1001e93901213fd8eeacd612e736d12e2e95df.jpg?tbpicau=2026-12-30-05_70646df6ab072df45b3ff377471692d3",
-      "heat": "472,880 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/8c1001e93901213fd8eeacd612e736d12e2e95df.jpg?tbpicau=2026-12-31-05_85bcae9f291da65fd8f1e3c4a46b82f7",
+      "heat": "966,294 讨论"
     },
     {
       "id": "tieba-hot-999a0fbcec0d5296",
@@ -2996,12 +3024,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375048&topic_name=%E5%A4%96%E7%BD%91%E6%90%9E%E6%AF%8F%E6%97%A5%E6%8A%95%E7%A5%A8%E6%B7%98%E6%B1%B0%E5%9B%BD%E5%AE%B6",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 12,
+      "rank": 14,
       "description": "国外网站lastcountry走红，全球网友每天投票删除一个国家，首日以色列出局，随后美国、印度、俄罗斯、阿根廷等国先后被投出。最后存活的国家会是哪个？",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/e4dde71190ef76c6271e0b21db16fdfaae5167e8.jpg?tbpicau=2026-12-30-05_8562678ad1db490eab729f909895f187",
-      "heat": "461,662 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/e4dde71190ef76c6271e0b21db16fdfaae5167e8.jpg?tbpicau=2026-12-31-05_29bd192c09499547dd9638d321c8c587",
+      "heat": "920,890 讨论"
     },
     {
       "id": "tieba-hot-a0fae2662e002c6a",
@@ -3010,12 +3038,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375058&topic_name=CS2%E8%A7%82%E4%BC%97%E6%BF%80%E5%A2%9E%E5%9C%BA%E9%A6%86%E5%8F%88%E7%88%86%E7%82%B8%E4%BA%86",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 13,
+      "rank": 15,
       "description": "12月18日中午BLAST官宣：2028年拉斯维加斯Major定档11月17日至12月3日，搬进MLB运动家队全新棒球场。3.3万个座位、室内1.8万平方英尺巨屏，Major史上首次启用Stadium级场馆，这也是该球场首个非MLB赛事，BLAST称其为北美史上规模最大的电竞赛事，赌城会展与旅游局还批了200万美元赞助。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/a8014c086e061d9518b2ca323df40ad163d9cac0.jpg?tbpicau=2026-12-30-05_f09423f853b92418d6fa4eabdd85e0d7",
-      "heat": "381,492 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/a8014c086e061d9518b2ca323df40ad163d9cac0.jpg?tbpicau=2026-12-31-05_d5bbd6e4dd4a4a51d3c36497953157e4",
+      "heat": "843,840 讨论"
     },
     {
       "id": "tieba-hot-c96b30381655efc4",
@@ -3024,12 +3052,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375030&topic_name=%E5%A4%8D%E8%81%945%E8%B1%86%E7%93%A3%E8%AF%84%E5%88%86%E4%BD%8E%E4%BA%8E%E7%89%9B%E6%9D%A5",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 14,
+      "rank": 16,
       "description": "《复仇者联盟5》豆瓣评分降至5.9分，已低于曾因低质抽象而出圈的动画电影《牛来》。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/b64543a98226cffce91049b8ff014a90f603ea87.jpg?tbpicau=2026-12-30-05_0a951da5c7627507f16e4fdbfada67d6",
-      "heat": "277,627 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/b64543a98226cffce91049b8ff014a90f603ea87.jpg?tbpicau=2026-12-31-05_67101dc90c0965ed693495b61e15ff03",
+      "heat": "758,190 讨论"
     },
     {
       "id": "tieba-hot-d72fa72f7a3c8ead",
@@ -3038,12 +3066,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375052&topic_name=%E5%A4%A7%E8%82%A5%E9%B1%BC%E5%90%A7%E4%B8%BB%E5%A4%BA%E8%88%8D%E5%A4%A7%E4%B9%B1%E6%96%97",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 15,
+      "rank": 17,
       "description": "吧主被夺舍，真假静心大乱斗！晒截图、站队伍、爆猛料，发贴参战就差你！",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/b3fb43166d224f4a0c3981194ff790529822d11c.jpg?tbpicau=2026-12-30-05_c48dbb47ff27095d2e1376d5c4f955d8",
-      "heat": "264,112 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/b3fb43166d224f4a0c3981194ff790529822d11c.jpg?tbpicau=2026-12-31-05_3bab2691f17979d9f644cf23f6bf9f75",
+      "heat": "631,428 讨论"
     },
     {
       "id": "tieba-hot-67bea6da5caf17b3",
@@ -3052,12 +3080,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374926&topic_name=%E5%A5%B6%E9%BE%99%E6%8A%8A%E5%A5%B6%E8%9B%99%E7%BB%99%E5%91%8A%E4%BA%86",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 16,
+      "rank": 18,
       "description": "“奶龙”把“奶蛙”告了！官方维权声明称仅针对个别主体的商业化运营行为，非网友出于娱乐的二创。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/3bf33a87e950352aa447a7021543fbf2b2118b92.jpg?tbpicau=2026-12-30-05_09bdf709070d5af9ac48b9edcf032901",
-      "heat": "250,065 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/3bf33a87e950352aa447a7021543fbf2b2118b92.jpg?tbpicau=2026-12-31-05_6084f9609409b7f47d539160282134aa",
+      "heat": "549,302 讨论"
     },
     {
       "id": "tieba-hot-113143860b660c7d",
@@ -3066,12 +3094,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375042&topic_name=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89%E4%B8%AD%E7%BE%8E9%E5%AE%B6AI%E5%B7%A8%E5%A4%B4",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 17,
+      "rank": 19,
       "description": "美国四州联合起诉中美九家AI企业，要求暂停高风险前沿模型训练，OpenAI、Anthropic、Google、DeepSeek、阿里巴巴等均被列为被告。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/a8014c086e061d951f62c7323df40ad162d9ca90.jpg?tbpicau=2026-12-30-05_b18020dbd15c2f507a481aa7ae95994d",
-      "heat": "175,714 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/a8014c086e061d951f62c7323df40ad162d9ca90.jpg?tbpicau=2026-12-31-05_315c550c29bc86577684208047ee21c3",
+      "heat": "410,904 讨论"
     },
     {
       "id": "tieba-hot-ac3b502eae7d3da9",
@@ -3080,12 +3108,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28375001&topic_name=%E5%A4%8D%E8%81%945%E7%A5%A8%E6%88%BF%E9%A2%84%E6%9C%9F%E5%B7%B2%E5%B4%A9%E7%9B%98",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 18,
+      "rank": 20,
       "description": "《复仇者联盟5》上映后口碑崩盘，导致其内地总票房预测在一天内从约23亿元断崖式暴跌至14亿元左右，单日蒸发近10亿。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/d058ccbf6c81800ab4760404f73533fa828b472d.jpg?tbpicau=2026-12-30-05_d0a4ef4716fa661d8f4716ffcf40a9b3",
-      "heat": "164,346 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/d058ccbf6c81800ab4760404f73533fa828b472d.jpg?tbpicau=2026-12-31-05_82d52e0108be762c3c85b2f2f69d5b51",
+      "heat": "321,695 讨论"
     },
     {
       "id": "tieba-hot-1f44ed4ef03fc7e7",
@@ -3094,12 +3122,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374928&topic_name=LCK%E5%B9%B4%E5%BA%A6%E7%AC%AC%E4%B8%80%E9%98%B5%E5%AE%B9%E5%87%BA%E7%82%89",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 19,
+      "rank": 21,
       "description": "2026 LCK年度第一阵容正式揭晓，Zeus、Kanavi、Chovy、Peyz、Keria五人入选。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/f636afc379310a55b0c85afef14543a9832610cf.jpg?tbpicau=2026-12-30-05_b2bcb4e32986184a02cdb44606cc3aa8",
-      "heat": "130,320 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/f636afc379310a55b0c85afef14543a9832610cf.jpg?tbpicau=2026-12-31-05_14b15c43e03b3e95fcc9ca70136c62d0",
+      "heat": "249,510 讨论"
     },
     {
       "id": "tieba-hot-a3cb76f23c25cb56",
@@ -3108,12 +3136,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374961&topic_name=%E6%B5%B7%E8%B4%BC%E7%8E%8B1202%E8%AF%9D%3A%E4%B8%96%E7%95%8C%E4%B9%8B%E7%8E%8BVS%E7%81%B5%E9%AD%82%E4%B9%8B%E7%8E%8B",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 20,
+      "rank": 22,
       "description": "海贼王1202话：伊姆持怨魔剑要杀军子，布鲁克突然现身，放出巨大灵魂体挡下攻击，抱起她：以后别再对我撒谎了。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/0824ab18972bd407dc9f54f73d899e510fb30964.jpg?tbpicau=2026-12-30-05_a03a40a545456678fcd5fe7571f0b4f2",
-      "heat": "113,014 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/0824ab18972bd407dc9f54f73d899e510fb30964.jpg?tbpicau=2026-12-31-05_164491adf7a91ccde51a2a569535601b",
+      "heat": "220,158 讨论"
     },
     {
       "id": "tieba-hot-ecbfac761982a018",
@@ -3122,12 +3150,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374951&topic_name=%E5%8E%9F%E7%A5%9E7.3%E5%86%B0%E7%A5%9E%E5%8D%A1%E6%B1%A0%E5%AE%9E%E6%B5%8B",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 21,
+      "rank": 23,
       "description": "原神7.3冰神上线后，吧友实测21冰神15金仅47万DPS、与米提亚5金相当，00冰神约21万DPS。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/908fa0ec08fa513d1c4ee8d47b6d55fbb3fbd9d0.jpg?tbpicau=2026-12-30-05_965a47ba20125fd83a4d6d5a1a33a0d4",
-      "heat": "92,340 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/908fa0ec08fa513d1c4ee8d47b6d55fbb3fbd9d0.jpg?tbpicau=2026-12-31-05_ec243c9b5175402a35151ad8118169e6",
+      "heat": "211,072 讨论"
     },
     {
       "id": "tieba-hot-a09a4ea7721b6eef",
@@ -3136,12 +3164,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374837&topic_name=XQC%E9%9D%A0%E5%90%90%E6%A7%BDAI%E5%81%9A%E5%87%BA%E6%B8%B8%E6%88%8F",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 22,
+      "rank": 24,
       "description": "海外知名主播xQc直播做游戏，完全不懂代码，靠咆哮式口头指令指挥AI干活。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/f7246b600c338744b5dabc76170fd9f9d72aa099.jpg?tbpicau=2026-12-30-05_b7c1cd106431117adab6dc31b6685b6d",
-      "heat": "68,103 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/f7246b600c338744b5dabc76170fd9f9d72aa099.jpg?tbpicau=2026-12-31-05_f2310894c4e6bb4ce75b062a303b3733",
+      "heat": "188,209 讨论"
     },
     {
       "id": "tieba-hot-90b6c984a68c012e",
@@ -3150,12 +3178,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374981&topic_name=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%AE%98%E5%AE%A3",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 23,
+      "rank": 25,
       "description": "中央广播电视总台发布2027年羊年春晚主题与主标识。晚会以“绵绵吉祥 喜气洋洋”为主题，主标识定名“绵绵吉祥纹”，彰显中华神韵。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/0e2442a7d933c8953f0f1b71971373f082020043.jpg?tbpicau=2026-12-30-05_66dfa20f35028cae27fa2dc9c1783ab4",
-      "heat": "53,992 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/0e2442a7d933c8953f0f1b71971373f082020043.jpg?tbpicau=2026-12-31-05_880af3ccd8738a10613fb82cc4bdd0e3",
+      "heat": "143,412 讨论"
     },
     {
       "id": "tieba-hot-1be269d0e158813e",
@@ -3164,26 +3192,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374809&topic_name=%E8%B4%B4%E5%90%A7%E5%B7%B2%E5%85%A8%E9%9D%A2%E5%AE%9E%E7%8E%B0%E4%BA%BA%E6%9D%A5%E9%B1%BC%E5%BE%80",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 24,
+      "rank": 26,
       "description": "兴趣不分物种，人鱼皆是吧友！最初圈地自萌的大肥鱼，如今已经游进asoul、kpl、孙笑川吧等各个兴趣圈子，跟人类一起玩起了圈内梗。原来大肥鱼吧只是鱼塘，整个贴吧才是大海！",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/d000baa1cd11728ba9722b288efcc3cec3fd2c59.jpg?tbpicau=2026-12-30-05_ae1dbe34f7856b1fee149a1549a9a65d",
-      "heat": "46,767 讨论"
-    },
-    {
-      "id": "tieba-hot-de3a2e4751c74950",
-      "sourceId": "tieba-hot",
-      "title": "TES官宣多人离队",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374983&topic_name=TES%E5%AE%98%E5%AE%A3%E5%A4%9A%E4%BA%BA%E7%A6%BB%E9%98%9F",
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false,
-      "rank": 25,
-      "description": "TES集中官宣一教练三选手离队，离队者为主教练Poppy、中单Creme、辅助Zhuo和打野Tian，四人均以“成为自由人、正式断开连接”作别。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/f31fbe096b63f62420cfba09c144ebf81a4ca32e.jpg?tbpicau=2026-12-30-05_8007118c5ada3517a2f98e0b140d8de6",
-      "heat": "40,998 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/d000baa1cd11728ba9722b288efcc3cec3fd2c59.jpg?tbpicau=2026-12-31-05_1c8ad5a2c1d1daa09eff51e6b392c490",
+      "heat": "109,930 讨论"
     },
     {
       "id": "tieba-hot-edfa703c1556ba54",
@@ -3192,12 +3206,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374103&topic_name=%E5%91%A8%E5%B9%B4%E5%BA%86%E7%9B%98%E7%82%B9%E6%88%91%E7%9A%84%E8%B4%B4%E5%90%A7%E7%94%9F%E6%B6%AF",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 26,
+      "rank": 27,
       "description": "从第一次发帖、第一次当吧主，到结识同好、见证吧内大事件，不知不觉间，贴吧也记录下吧友们人生中许多重要的时刻。一起来发帖聊聊吧！",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/ca1349540923dd54142a88629709b3de9c82485a.jpg?tbpicau=2026-12-30-05_ac53391b662336c9ab8042766ed0832a",
-      "heat": "39,590 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/ca1349540923dd54142a88629709b3de9c82485a.jpg?tbpicau=2026-12-31-05_126fa31211406a9789606b3f6bcbd0c8",
+      "heat": "98,268 讨论"
     },
     {
       "id": "tieba-hot-f2bca4ef29a9a1dd",
@@ -3206,12 +3220,12 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374361&topic_name=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%88%9B%E4%BD%9C%E5%A4%A7%E8%B5%9B",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 27,
+      "rank": 28,
       "description": "白银之城开服创作征集：攻略、摄影、剧情考据、整活梗图、二创同人五赛道，共记初见之旅。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/d0c8a786c9177f3e5015f60736cf3bc79f3d5692.jpg?tbpicau=2026-12-30-05_eaa9858e359dd5d029b72da21eb68692",
-      "heat": "33,072 讨论"
+      "image": "https://tiebapic.baidu.com/forum/pic/item/d0c8a786c9177f3e5015f60736cf3bc79f3d5692.jpg?tbpicau=2026-12-31-05_0d024564d776e870414f3238a84d188c",
+      "heat": "81,192 讨论"
     },
     {
       "id": "tieba-hot-b38dbe44c60ce0ab",
@@ -3220,62 +3234,26 @@
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374763&topic_name=DS%E6%9B%B4%E6%96%B0%E5%90%A7%E5%8F%8B%E7%8E%A9%E5%87%BA%E6%96%B0%E8%8A%B1%E6%A0%B7",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false,
-      "rank": 28,
-      "description": "DS更新后又解锁了哪些新花样？晒出你的神奇玩法、意外发现和神级操作，看看谁玩得最溜！",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/a1ec08fa513d26973bcbb75713fbb2fb4316d8a4.jpg?tbpicau=2026-12-30-05_da38a42ec02dd288b4493effdfb629cd",
-      "heat": "23,637 讨论"
-    },
-    {
-      "id": "tieba-hot-c2368b5e1081745e",
-      "sourceId": "tieba-hot",
-      "title": "AL新阵容确定",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374841&topic_name=AL%E6%96%B0%E9%98%B5%E5%AE%B9%E7%A1%AE%E5%AE%9A",
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 29,
-      "description": "LPL冬季转会期，AL战队新赛季阵容已基本敲定，上单Breathe、打野Tian、中单Shanks、下路Hope、辅助Kael。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/a6efce1b9d16fdfa0c6b55e4f28f8c5494ee7bb1.jpg?tbpicau=2026-12-30-05_68b0023866d7aa04cec9e9c9e7d49a43",
-      "heat": "20,256 讨论"
+      "description": "DS更新后又解锁了哪些新花样？晒出你的神奇玩法、意外发现和神级操作，看看谁玩得最溜！",
+      "image": "https://tiebapic.baidu.com/forum/pic/item/a1ec08fa513d26973bcbb75713fbb2fb4316d8a4.jpg?tbpicau=2026-12-31-05_f3816d0270f6489c54a3bdfd62eec665",
+      "heat": "75,784 讨论"
     },
     {
-      "id": "tieba-hot-b7f1bec8220748da",
+      "id": "tieba-hot-de3a2e4751c74950",
       "sourceId": "tieba-hot",
-      "title": "原神7.3版本更新",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374866&topic_name=%E5%8E%9F%E7%A5%9E7.3%E7%89%88%E6%9C%AC%E6%9B%B4%E6%96%B0",
+      "title": "TES官宣多人离队",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374983&topic_name=TES%E5%AE%98%E5%AE%A3%E5%A4%9A%E4%BA%BA%E7%A6%BB%E9%98%9F",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 30,
-      "description": "原神7.3版本现已更新，新版本体验如何？分享你的配队灵感，挑一帧聊聊打动你的细节，也欢迎晒出抽卡高光或新池备战计划。",
-      "image": "https://tiebapic.baidu.com/forum/pic/item/d62a6059252dd42a46b9aaa1453b5bb5c9eab80c.jpg?tbpicau=2026-12-30-05_c817114ebc8a06ff6af452080fbdb413",
-      "heat": "16,210 讨论"
-    },
-    {
-      "id": "zhihu-hot-7088e5f1a24bea2e",
-      "sourceId": "zhihu-hot",
-      "title": "路易吉因枪杀美医保巨头CEO被判 35 年监禁，如何解读这一判决？",
-      "url": "https://www.zhihu.com/question/2117518434930128048",
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false,
-      "rank": 1
-    },
-    {
-      "id": "zhihu-hot-cfcf60ca566201c5",
-      "sourceId": "zhihu-hot",
-      "title": "复联5口碑塌了，上映首日遭百万退票，预测总票房将砍半，你认为这是什么造成的？",
-      "url": "https://www.zhihu.com/question/2117224982627591986",
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false,
-      "rank": 2
+      "description": "TES集中官宣一教练三选手离队，离队者为主教练Poppy、中单Creme、辅助Zhuo和打野Tian，四人均以“成为自由人、正式断开连接”作别。",
+      "image": "https://tiebapic.baidu.com/forum/pic/item/f31fbe096b63f62420cfba09c144ebf81a4ca32e.jpg?tbpicau=2026-12-31-05_d1d1facc5c40b10a10ffdda96e27efa9",
+      "heat": "60,489 讨论"
     },
     {
       "id": "zhihu-hot-61903b86b96d374c",
@@ -3284,9 +3262,9 @@
       "url": "https://www.zhihu.com/question/2117004512871446450",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 3
+      "rank": 1
     },
     {
       "id": "zhihu-hot-02ad41dd85d77c08",
@@ -3295,7 +3273,29 @@
       "url": "https://www.zhihu.com/question/2115244752308270598",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false,
+      "rank": 2
+    },
+    {
+      "id": "zhihu-hot-4087ebd4b41428ca",
+      "sourceId": "zhihu-hot",
+      "title": "“004型航母”会成为全球史上最大战舰吗？",
+      "url": "https://www.zhihu.com/question/2007777533496677142",
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false,
+      "rank": 3
+    },
+    {
+      "id": "zhihu-hot-327877e913733e95",
+      "sourceId": "zhihu-hot",
+      "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
+      "url": "https://www.zhihu.com/question/2117543860473684943",
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 4
     },
@@ -3306,40 +3306,40 @@
       "url": "https://www.zhihu.com/question/2116853954965522362",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 5
     },
     {
-      "id": "zhihu-hot-c9e9d488511f43aa",
+      "id": "zhihu-hot-eaa3a6787ad08321",
       "sourceId": "zhihu-hot",
-      "title": "为什么有些人存款已经有50万了，买一杯20元的奶茶还是要犹豫半天？",
-      "url": "https://www.zhihu.com/question/2113663642373837377",
+      "title": "英国首相伯纳姆提议废除近700年历史的贵族院，王室罕见表态，他能做到么，君主立宪制会受影响吗？",
+      "url": "https://www.zhihu.com/question/2116993718838416263",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 6
     },
     {
-      "id": "zhihu-hot-327877e913733e95",
+      "id": "zhihu-hot-427197bb0f417a58",
       "sourceId": "zhihu-hot",
-      "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
-      "url": "https://www.zhihu.com/question/2117543860473684943",
+      "title": "如何评价《复仇者联盟 5》中刘思慕饰演的尚气？",
+      "url": "https://www.zhihu.com/question/2116522469888747220",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 7
     },
     {
-      "id": "zhihu-hot-136a065b0ec5b83f",
+      "id": "zhihu-hot-7ad30d5cd701dc96",
       "sourceId": "zhihu-hot",
-      "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
-      "url": "https://www.zhihu.com/question/2116295283046999441",
+      "title": "如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？",
+      "url": "https://www.zhihu.com/question/2117742550350160135",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 8
     },
@@ -3350,7 +3350,7 @@
       "url": "https://www.zhihu.com/question/2095250067158463978",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 9
     },
@@ -3361,51 +3361,51 @@
       "url": "https://www.zhihu.com/question/2116960411773882659",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 10
     },
     {
-      "id": "zhihu-hot-978fdbc1f9e644fb",
+      "id": "zhihu-hot-ea1c8ca2384cff6f",
       "sourceId": "zhihu-hot",
-      "title": "如何评价2027考研英语一、英语二难度？你认为哪个部分最难？",
-      "url": "https://www.zhihu.com/question/2117653478730490865",
+      "title": "如何评价《潜伏》里的戴笠？",
+      "url": "https://www.zhihu.com/question/732583940",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 11
     },
     {
-      "id": "zhihu-hot-fcf173979051e1c6",
+      "id": "zhihu-hot-136a065b0ec5b83f",
       "sourceId": "zhihu-hot",
-      "title": "如何评价Gemini Helium(氦)？",
-      "url": "https://www.zhihu.com/question/2117404292034343238",
+      "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
+      "url": "https://www.zhihu.com/question/2116295283046999441",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 12
     },
     {
-      "id": "zhihu-hot-3129fb70d780b36a",
+      "id": "zhihu-hot-567e9f6a24da8136",
       "sourceId": "zhihu-hot",
-      "title": "2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？",
-      "url": "https://www.zhihu.com/question/2116174022149009535",
+      "title": "胖东来称卡蓓诺洗发水品牌和质量没有问题，是因价格及品牌营销模式问题下架，是这样吗？后续将如何处理？",
+      "url": "https://www.zhihu.com/question/2117704458897584565",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 13
     },
     {
-      "id": "zhihu-hot-5ff727a7c7934564",
+      "id": "zhihu-hot-50fb99fb0d45c7d0",
       "sourceId": "zhihu-hot",
-      "title": "《武林外传》里的展护卫到底是不是太监？",
-      "url": "https://www.zhihu.com/question/453577141",
+      "title": "如何看待诺奖得主 David Baker 用 AI 自查实验室论文，结果发现 4 篇有问题的论文？",
+      "url": "https://www.zhihu.com/question/2117572483922633444",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 14
     },
@@ -3416,9 +3416,20 @@
       "url": "https://www.zhihu.com/question/2117419187467559323",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 15
+    },
+    {
+      "id": "zhihu-hot-a4a73bf91c138dcb",
+      "sourceId": "zhihu-hot",
+      "title": "网传「本质哥」张林患双相情感障碍，真实情况如何？AI 行业极速内卷，会给从业者带来怎样的心理压力？",
+      "url": "https://www.zhihu.com/question/2117276225890807907",
+      "channel": "趣事",
+      "kind": "topic",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
+      "bodyAllowed": false,
+      "rank": 16
     },
     {
       "id": "zhihu-hot-780c4e0121f722b2",
@@ -3427,9 +3438,9 @@
       "url": "https://www.zhihu.com/question/2116642261735949983",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "zhihu-hot-ca25c6ebdab444eb",
@@ -3438,29 +3449,18 @@
       "url": "https://www.zhihu.com/question/2115052613112813529",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
-      "bodyAllowed": false,
-      "rank": 17
-    },
-    {
-      "id": "zhihu-hot-19a6f0cfb0a698ad",
-      "sourceId": "zhihu-hot",
-      "title": "Linus 怒批 Linux 纵容超长文件名，提议设文件名 1KB 上限，该方案落地难度有多大？",
-      "url": "https://www.zhihu.com/question/2116337123406123530",
-      "channel": "趣事",
-      "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 18
     },
     {
-      "id": "zhihu-hot-ddfc39d8d6b483fe",
+      "id": "zhihu-hot-56791395c60b380d",
       "sourceId": "zhihu-hot",
-      "title": "大多数 985 高校已本研倒挂，背后的原因是什么？高校的人才培养结构正发生怎样的变化？",
-      "url": "https://www.zhihu.com/question/2117358192044926339",
+      "title": "日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？",
+      "url": "https://www.zhihu.com/question/2117654940298638639",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 19
     },
@@ -3471,7 +3471,7 @@
       "url": "https://www.zhihu.com/question/2046140028510852985",
       "channel": "趣事",
       "kind": "topic",
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "bodyAllowed": false,
       "rank": 20
     },
@@ -4315,7 +4315,7 @@
       "currency": "CNY",
       "unit": "点",
       "value": null,
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "source": "来源组件",
       "url": "https://gu.qq.com/sh000001",
       "delayLabel": "在来源组件中查看；本站未保存报价"
@@ -4328,7 +4328,7 @@
       "currency": "CNY",
       "unit": "点",
       "value": null,
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "source": "来源组件",
       "url": "https://gu.qq.com/sz399001",
       "delayLabel": "在来源组件中查看；本站未保存报价"
@@ -4341,7 +4341,7 @@
       "currency": "USD",
       "unit": "点",
       "value": null,
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "source": "来源组件",
       "url": "https://gu.qq.com/us.INX",
       "delayLabel": "在来源组件中查看；本站未保存报价"
@@ -4354,7 +4354,7 @@
       "currency": "USD",
       "unit": "点",
       "value": null,
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "source": "来源组件",
       "url": "https://gu.qq.com/us.IXIC",
       "delayLabel": "在来源组件中查看；本站未保存报价"
@@ -4367,7 +4367,7 @@
       "currency": "USD",
       "unit": "美元/股",
       "value": null,
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "source": "来源组件",
       "url": "https://gu.qq.com/usAAPL",
       "delayLabel": "在来源组件中查看；本站未保存报价"
@@ -4380,7 +4380,7 @@
       "currency": "USD",
       "unit": "美元/股",
       "value": null,
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "source": "来源组件",
       "url": "https://gu.qq.com/usMSFT",
       "delayLabel": "在来源组件中查看；本站未保存报价"
@@ -4393,7 +4393,7 @@
       "currency": "USD",
       "unit": "美元/盎司",
       "value": null,
-      "fetchedAt": "2026-12-19T13:04:18.443Z",
+      "fetchedAt": "2026-12-19T17:32:17.865Z",
       "source": "来源组件",
       "url": "https://gu.qq.com/hf_XAU",
       "delayLabel": "在来源组件中查看；本站未保存报价"
